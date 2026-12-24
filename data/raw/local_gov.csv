@@ -1,0 +1,220 @@
+Source_Group,Item,BS_Year,AD_Year,Measure,Value
+All Sources,Total,2081/82,2024/25,Actual,437398.10
+All Sources,Total,2080/81,2023/24,Actual,423790.27
+All Sources,Total,2079/80,2022/23,Actual_Expenditure,453817.73
+All Sources,Total,2078/79,2021/22,Actual_Expenditure,424169.39
+All Sources,Total,2076/77,2019/20,Balance,84247.83
+All Sources,Total,2081/82,2024/25,Budget,572860.93
+All Sources,Total,2080/81,2023/24,Budget,551830.52
+All Sources,Total,2079/80,2022/23,Budget_Estimate,601255.11
+All Sources,Total,2078/79,2021/22,Budget_Estimate,526424.84
+All Sources,Total,2077/78,2020/21,Disbursement,391436.28
+All Sources,Total,2076/77,2019/20,Disbursement,320059.66
+All Sources,Total,2077/78,2020/21,Receipt_Or_Transfer,493003.86
+All Sources,Total,2076/77,2019/20,Receipt_Or_Transfer,404307.49
+Federal Government,Complementary Grant-Capital,2081/82,2024/25,Actual,4478.01
+Federal Government,Complementary Grant-Capital,2080/81,2023/24,Actual,4743.61
+Federal Government,Complementary Grant-Capital,2079/80,2022/23,Actual_Expenditure,4813.12
+Federal Government,Complementary Grant-Capital,2081/82,2024/25,Budget,6988.00
+Federal Government,Complementary Grant-Capital,2080/81,2023/24,Budget,7045.70
+Federal Government,Complementary Grant-Capital,2079/80,2022/23,Budget_Estimate,7283.00
+Federal Government,Complementary Grant-Recurrent,2081/82,2024/25,Budget,12.00
+Federal Government,Complementary grant,2078/79,2021/22,Actual_Expenditure,3683.12
+Federal Government,Complementary grant,2078/79,2021/22,Budget_Estimate,4402.70
+Federal Government,Conditional Grant-Capital,2081/82,2024/25,Actual,22219.93
+Federal Government,Conditional Grant-Capital,2080/81,2023/24,Actual,11923.10
+Federal Government,Conditional Grant-Capital,2079/80,2022/23,Actual_Expenditure,22481.76
+Federal Government,Conditional Grant-Capital,2081/82,2024/25,Budget,31589.41
+Federal Government,Conditional Grant-Capital,2080/81,2023/24,Budget,16306.36
+Federal Government,Conditional Grant-Capital,2079/80,2022/23,Budget_Estimate,28572.57
+Federal Government,Conditional Grant-Recurrent,2081/82,2024/25,Actual,157850.03
+Federal Government,Conditional Grant-Recurrent,2080/81,2023/24,Actual,157078.93
+Federal Government,Conditional Grant-Recurrent,2079/80,2022/23,Actual_Expenditure,162809.97
+Federal Government,Conditional Grant-Recurrent,2081/82,2024/25,Budget,178229.57
+Federal Government,Conditional Grant-Recurrent,2080/81,2023/24,Budget,176306.87
+Federal Government,Conditional Grant-Recurrent,2079/80,2022/23,Budget_Estimate,180466.46
+Federal Government,Conditional grant,2078/79,2021/22,Actual_Expenditure,173249.59
+Federal Government,Conditional grant,2078/79,2021/22,Budget_Estimate,184192.60
+Federal Government,Equalization Grant,2081/82,2024/25,Actual,70229.65
+Federal Government,Equalization Grant,2080/81,2023/24,Actual,69219.18
+Federal Government,Equalization Grant,2079/80,2022/23,Actual_Expenditure,76447.55
+Federal Government,Equalization Grant,2078/79,2021/22,Actual_Expenditure,72352.82
+Federal Government,Equalization Grant,2081/82,2024/25,Budget,88000.00
+Federal Government,Equalization Grant,2080/81,2023/24,Budget,87352.90
+Federal Government,Equalization Grant,2079/80,2022/23,Budget_Estimate,100231.30
+Federal Government,Equalization Grant,2078/79,2021/22,Budget_Estimate,94501.60
+Federal Government,Special Grant-Capital,2081/82,2024/25,Actual,5121.17
+Federal Government,Special Grant-Capital,2080/81,2023/24,Actual,4917.58
+Federal Government,Special Grant-Capital,2079/80,2022/23,Actual_Expenditure,5360.66
+Federal Government,Special Grant-Capital,2081/82,2024/25,Budget,7341.00
+Federal Government,Special Grant-Capital,2080/81,2023/24,Budget,7453.00
+Federal Government,Special Grant-Capital,2079/80,2022/23,Budget_Estimate,7618.90
+Federal Government,Special Grant-Recurrent,2081/82,2024/25,Actual,826.38
+Federal Government,Special Grant-Recurrent,2080/81,2023/24,Actual,974.46
+Federal Government,Special Grant-Recurrent,2079/80,2022/23,Actual_Expenditure,869.24
+Federal Government,Special Grant-Recurrent,2081/82,2024/25,Budget,1159.00
+Federal Government,Special Grant-Recurrent,2080/81,2023/24,Budget,1273.90
+Federal Government,Special Grant-Recurrent,2079/80,2022/23,Budget_Estimate,1522.10
+Federal Government,Special grant,2078/79,2021/22,Actual_Expenditure,4773.48
+Federal Government,Special grant,2078/79,2021/22,Budget_Estimate,5840.90
+Federal Government,Total,2081/82,2024/25,Actual,260725.16
+Federal Government,Total,2080/81,2023/24,Actual,248856.86
+Federal Government,Total,2079/80,2022/23,Actual_Expenditure,272782.30
+Federal Government,Total,2078/79,2021/22,Actual_Expenditure,254059.01
+Federal Government,Total,2081/82,2024/25,Budget,313318.97
+Federal Government,Total,2080/81,2023/24,Budget,295738.73
+Federal Government,Total,2079/80,2022/23,Budget_Estimate,325694.33
+Federal Government,Total,2078/79,2021/22,Budget_Estimate,288937.80
+Government of Nepal,Complementary grant,2076/77,2019/20,Balance,1254.89
+Government of Nepal,Complementary grant,2077/78,2020/21,Disbursement,3820.83
+Government of Nepal,Complementary grant,2076/77,2019/20,Disbursement,2789.31
+Government of Nepal,Complementary grant,2077/78,2020/21,Receipt_Or_Transfer,5088.66
+Government of Nepal,Complementary grant,2076/77,2019/20,Receipt_Or_Transfer,4044.20
+Government of Nepal,Conditional grant,2076/77,2019/20,Balance,460.40
+Government of Nepal,Conditional grant,2077/78,2020/21,Disbursement,162848.27
+Government of Nepal,Conditional grant,2076/77,2019/20,Disbursement,144692.80
+Government of Nepal,Conditional grant,2077/78,2020/21,Receipt_Or_Transfer,183302.51
+Government of Nepal,Conditional grant,2076/77,2019/20,Receipt_Or_Transfer,145153.20
+Government of Nepal,Equalization Grant,2076/77,2019/20,Balance,294.73
+Government of Nepal,Equalization Grant,2077/78,2020/21,Disbursement,68174.36
+Government of Nepal,Equalization Grant,2076/77,2019/20,Disbursement,89618.27
+Government of Nepal,Equalization Grant,2077/78,2020/21,Receipt_Or_Transfer,89973.27
+Government of Nepal,Equalization Grant,2076/77,2019/20,Receipt_Or_Transfer,89913.00
+Government of Nepal,Special grant,2076/77,2019/20,Balance,1482.30
+Government of Nepal,Special grant,2077/78,2020/21,Disbursement,4367.60
+Government of Nepal,Special grant,2076/77,2019/20,Disbursement,2430.30
+Government of Nepal,Special grant,2077/78,2020/21,Receipt_Or_Transfer,5834.15
+Government of Nepal,Special grant,2076/77,2019/20,Receipt_Or_Transfer,3912.60
+Government of Nepal,Total,2076/77,2019/20,Balance,3492.32
+Government of Nepal,Total,2077/78,2020/21,Disbursement,239211.06
+Government of Nepal,Total,2076/77,2019/20,Disbursement,239530.68
+Government of Nepal,Total,2077/78,2020/21,Receipt_Or_Transfer,284198.59
+Government of Nepal,Total,2076/77,2019/20,Receipt_Or_Transfer,243023.00
+Inter Government Other Fiscal Transfer,From Government of Nepal,2076/77,2019/20,Balance,62.00
+Inter Government Other Fiscal Transfer,From Government of Nepal,2076/77,2019/20,Disbursement,2505.00
+Inter Government Other Fiscal Transfer,From Government of Nepal,2076/77,2019/20,Receipt_Or_Transfer,2567.00
+Inter Government Other Fiscal Transfer,From Province Government,2076/77,2019/20,Balance,0.59
+Inter Government Other Fiscal Transfer,From Province Government,2076/77,2019/20,Disbursement,282.00
+Inter Government Other Fiscal Transfer,From Province Government,2076/77,2019/20,Receipt_Or_Transfer,282.59
+Inter Government Other Fiscal Transfer,Inter Local Level,2076/77,2019/20,Balance,15.74
+Inter Government Other Fiscal Transfer,Inter Local Level,2076/77,2019/20,Disbursement,27.96
+Inter Government Other Fiscal Transfer,Inter Local Level,2076/77,2019/20,Receipt_Or_Transfer,43.70
+Inter Government Other Fiscal Transfer,Total,2076/77,2019/20,Balance,78.33
+Inter Government Other Fiscal Transfer,Total,2076/77,2019/20,Disbursement,2814.96
+Inter Government Other Fiscal Transfer,Total,2076/77,2019/20,Receipt_Or_Transfer,2893.29
+Internal Source,Internal Source,2081/82,2024/25,Actual,69055.32
+Internal Source,Internal Source,2080/81,2023/24,Actual,79307.50
+Internal Source,Internal Source,2081/82,2024/25,Budget,114162.54
+Internal Source,Internal Source,2080/81,2023/24,Budget,124804.88
+Internal Source,Local internal source,2079/80,2022/23,Actual_Expenditure,87846.66
+Internal Source,Local internal source,2079/80,2022/23,Budget_Estimate,137890.07
+Internal Source,Revenue Sharing,2081/82,2024/25,Actual,84987.59
+Internal Source,Revenue Sharing,2080/81,2023/24,Actual,76163.12
+Internal Source,Revenue Sharing,2079/80,2022/23,Actual_Expenditure,70400.73
+Internal Source,Revenue Sharing,2081/82,2024/25,Budget,115112.92
+Internal Source,Revenue Sharing,2080/81,2023/24,Budget,104758.39
+Internal Source,Revenue Sharing,2079/80,2022/23,Budget_Estimate,107243.64
+Internal Source,Total,2081/82,2024/25,Actual,154042.92
+Internal Source,Total,2080/81,2023/24,Actual,155470.61
+Internal Source,Total,2079/80,2022/23,Actual_Expenditure,158247.39
+Internal Source,Total,2081/82,2024/25,Budget,229275.46
+Internal Source,Total,2080/81,2023/24,Budget,229563.27
+Internal Source,Total,2079/80,2022/23,Budget_Estimate,245133.71
+Local Government,Internal Source,2077/78,2020/21,Receipt_Or_Transfer,50938.66
+Local Government,Internal Source,2076/77,2019/20,Receipt_Or_Transfer,30532.40
+Local Government,Opening Balance,2077/78,2020/21,Receipt_Or_Transfer,59033.92
+Local Government,Opening Balance,2076/77,2019/20,Receipt_Or_Transfer,50785.10
+Local Government,Revenue Sharing,2077/78,2020/21,Receipt_Or_Transfer,73400.00
+Local Government,Revenue Sharing,2076/77,2019/20,Receipt_Or_Transfer,54149.70
+Local Government,Total,2076/77,2019/20,Balance,73945.47
+Local Government,Total,2077/78,2020/21,Disbursement,132847.06
+Local Government,Total,2076/77,2019/20,Disbursement,61521.73
+Local Government,Total,2077/78,2020/21,Receipt_Or_Transfer,183372.58
+Local Government,Total,2076/77,2019/20,Receipt_Or_Transfer,135467.20
+Local government internal source,Internal Source,2078/79,2021/22,Actual_Expenditure,150654.09
+Local government internal source,Internal Source,2078/79,2021/22,Budget_Estimate,37671.28
+Local government internal source,Total including opening balance and revenue sharing,2078/79,2021/22,Actual_Expenditure,150654.09
+Local government internal source,Total including opening balance and revenue sharing,2078/79,2021/22,Budget_Estimate,213838.44
+Province Government,Complementary Grant-Capital,2081/82,2024/25,Actual,4315.09
+Province Government,Complementary Grant-Capital,2080/81,2023/24,Actual,4299.02
+Province Government,Complementary Grant-Capital,2081/82,2024/25,Budget,7009.38
+Province Government,Complementary Grant-Capital,2080/81,2023/24,Budget,6798.34
+Province Government,Complementary Grant-Recurrent,2081/82,2024/25,Actual,222.72
+Province Government,Complementary Grant-Recurrent,2080/81,2023/24,Actual,321.02
+Province Government,Complementary Grant-Recurrent,2081/82,2024/25,Budget,352.61
+Province Government,Complementary Grant-Recurrent,2080/81,2023/24,Budget,489.67
+Province Government,Complementary grant,2076/77,2019/20,Balance,2280.52
+Province Government,Complementary grant,2077/78,2020/21,Disbursement,5717.29
+Province Government,Complementary grant,2076/77,2019/20,Disbursement,3501.18
+Province Government,Complementary grant,2077/78,2020/21,Receipt_Or_Transfer,7438.40
+Province Government,Complementary grant,2076/77,2019/20,Receipt_Or_Transfer,5781.70
+Province Government,Conditional Grant-Capital,2081/82,2024/25,Actual,8124.35
+Province Government,Conditional Grant-Capital,2080/81,2023/24,Actual,4122.35
+Province Government,Conditional Grant-Capital,2081/82,2024/25,Budget,9747.50
+Province Government,Conditional Grant-Capital,2080/81,2023/24,Budget,4852.86
+Province Government,Conditional Grant-Recurrent,2081/82,2024/25,Actual,2631.06
+Province Government,Conditional Grant-Recurrent,2080/81,2023/24,Actual,3757.71
+Province Government,Conditional Grant-Recurrent,2081/82,2024/25,Budget,3177.34
+Province Government,Conditional Grant-Recurrent,2080/81,2023/24,Budget,4611.65
+Province Government,Conditional grant,2076/77,2019/20,Balance,1535.11
+Province Government,Conditional grant,2077/78,2020/21,Disbursement,7078.68
+Province Government,Conditional grant,2076/77,2019/20,Disbursement,6742.09
+Province Government,Conditional grant,2077/78,2020/21,Receipt_Or_Transfer,8925.33
+Province Government,Conditional grant,2076/77,2019/20,Receipt_Or_Transfer,8277.20
+Province Government,Equalization Grant,2081/82,2024/25,Actual,5757.42
+Province Government,Equalization Grant,2080/81,2023/24,Actual,5462.91
+Province Government,Equalization Grant,2076/77,2019/20,Balance,2302.07
+Province Government,Equalization Grant,2081/82,2024/25,Budget,7614.80
+Province Government,Equalization Grant,2080/81,2023/24,Budget,7612.20
+Province Government,Equalization Grant,2077/78,2020/21,Disbursement,4368.74
+Province Government,Equalization Grant,2076/77,2019/20,Disbursement,3978.23
+Province Government,Equalization Grant,2077/78,2020/21,Receipt_Or_Transfer,6302.68
+Province Government,Equalization Grant,2076/77,2019/20,Receipt_Or_Transfer,6280.30
+Province Government,Special Grant-Capital,2081/82,2024/25,Actual,813.05
+Province Government,Special Grant-Capital,2080/81,2023/24,Actual,639.07
+Province Government,Special Grant-Capital,2081/82,2024/25,Budget,1185.00
+Province Government,Special Grant-Capital,2080/81,2023/24,Budget,866.00
+Province Government,Special Grant-Recurrent,2081/82,2024/25,Actual,766.34
+Province Government,Special Grant-Recurrent,2080/81,2023/24,Actual,860.71
+Province Government,Special Grant-Recurrent,2081/82,2024/25,Budget,1179.85
+Province Government,Special Grant-Recurrent,2080/81,2023/24,Budget,1297.80
+Province Government,Special grant,2076/77,2019/20,Balance,614.01
+Province Government,Special grant,2077/78,2020/21,Disbursement,2213.45
+Province Government,Special grant,2076/77,2019/20,Disbursement,1970.79
+Province Government,Special grant,2077/78,2020/21,Receipt_Or_Transfer,2766.28
+Province Government,Special grant,2076/77,2019/20,Receipt_Or_Transfer,2584.80
+Province Government,Total,2081/82,2024/25,Actual,22630.02
+Province Government,Total,2080/81,2023/24,Actual,19462.80
+Province Government,Total,2076/77,2019/20,Balance,6731.71
+Province Government,Total,2081/82,2024/25,Budget,30266.49
+Province Government,Total,2080/81,2023/24,Budget,26528.52
+Province Government,Total,2077/78,2020/21,Disbursement,19378.16
+Province Government,Total,2076/77,2019/20,Disbursement,16192.29
+Province Government,Total,2077/78,2020/21,Receipt_Or_Transfer,25432.69
+Province Government,Total,2076/77,2019/20,Receipt_Or_Transfer,22924.00
+Provincial government,Complementary Grant-Capital,2079/80,2022/23,Actual_Expenditure,2822.73
+Provincial government,Complementary Grant-Capital,2079/80,2022/23,Budget_Estimate,4285.22
+Provincial government,Complementary Grant-Recurrent,2079/80,2022/23,Actual_Expenditure,2370.96
+Provincial government,Complementary Grant-Recurrent,2079/80,2022/23,Budget_Estimate,3388.30
+Provincial government,Complementary grant,2078/79,2021/22,Actual_Expenditure,4755.29
+Provincial government,Complementary grant,2078/79,2021/22,Budget_Estimate,5731.10
+Provincial government,Conditional Grant-Capital,2079/80,2022/23,Actual_Expenditure,3804.44
+Provincial government,Conditional Grant-Capital,2079/80,2022/23,Budget_Estimate,4394.46
+Provincial government,Conditional Grant-Recurrent,2079/80,2022/23,Actual_Expenditure,6322.00
+Provincial government,Conditional Grant-Recurrent,2079/80,2022/23,Budget_Estimate,7695.93
+Provincial government,Conditional grant,2078/79,2021/22,Actual_Expenditure,7997.51
+Provincial government,Conditional grant,2078/79,2021/22,Budget_Estimate,8721.10
+Provincial government,Equalization Grant,2079/80,2022/23,Actual_Expenditure,5206.72
+Provincial government,Equalization Grant,2078/79,2021/22,Actual_Expenditure,4820.12
+Provincial government,Equalization Grant,2079/80,2022/23,Budget_Estimate,7674.41
+Provincial government,Equalization Grant,2078/79,2021/22,Budget_Estimate,7051.30
+Provincial government,Special Grant-Capital,2079/80,2022/23,Actual_Expenditure,749.08
+Provincial government,Special Grant-Capital,2079/80,2022/23,Budget_Estimate,927.36
+Provincial government,Special Grant-Recurrent,2079/80,2022/23,Actual_Expenditure,1512.11
+Provincial government,Special Grant-Recurrent,2079/80,2022/23,Budget_Estimate,2061.38
+Provincial government,Special grant,2078/79,2021/22,Actual_Expenditure,1883.37
+Provincial government,Special grant,2078/79,2021/22,Budget_Estimate,2145.10
+Provincial government,Total,2079/80,2022/23,Actual_Expenditure,22788.04
+Provincial government,Total,2078/79,2021/22,Actual_Expenditure,19456.29
+Provincial government,Total,2079/80,2022/23,Budget_Estimate,30427.06
+Provincial government,Total,2078/79,2021/22,Budget_Estimate,23648.60
