@@ -1,0 +1,10 @@
+Dataset,Series,Years_Used,Last_Actual_Year,Slope_Per_Year,R2_Score,Next_Year_Forecast
+Federal Expenditure,Capital Execution %,14,2024/25,-1.43,0.329,56.9
+Federal Expenditure,Financing Execution %,14,2024/25,-1.1,0.202,77.87
+Federal Expenditure,Recurrent Execution %,13,2024/25,-0.2,0.046,84.03
+Federal Expenditure,Total Execution %,14,2024/25,-0.57,0.225,77.31
+Customs Trade Summary,Customs Revenue (NPR Million),8,2022/23,29868.64,0.927,475553.15
+Customs Trade Summary,Exports (NPR Million),13,2022/23,6195.21,0.604,147583.95
+Customs Trade Summary,Imports (NPR Million),13,2022/23,101042.59,0.932,1796059.28
+Customs Trade Summary,Total Trade (NPR Million),4,2022/23,133242.64,0.47,2074604.11
+Customs Trade Summary,Trade Balance (NPR Million),10,2022/23,-110688.38,0.885,-1724608.85

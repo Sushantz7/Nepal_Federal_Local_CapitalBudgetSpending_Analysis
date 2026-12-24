@@ -1,0 +1,236 @@
+Start_Year_AD,BS_Year,AD_Year,Flow,HS_Chapter,HS_Code,Commodity,Trade_Value_NPR_M,Prev_BS_Year,Prev_Value_NPR_M,Abs_Change_NPR_M,Pct_Change,Series_Mean,Z_Score,Z_Flag,IQR_Flag,Is_Anomaly,Anomaly_Reason
+2022,2079/80,2022/23,Import,27,27111910,Liquidified Petrolium Gas (LPG),58154.114,2076/77,2782.132,55371.98,1990.3,113.12,5.38,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,72,72031000,"Ferrous products obtained by direct reduct on of iron ore,in lumps,pellets or si",43601.775,2076/77,4748.631,38853.14,818.2,113.12,2.02,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,71,71081200,"Other unwrought gold (incl gold plated wi t platinum), non-monetary.",21545.3,2076/77,179.524,21365.78,11901.4,113.12,33.8,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,10,10061090,Others Paddy,19994.413,2076/77,1520.33,18474.08,1215.1,113.12,3.16,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,88,88024000,"Aeroplanes and other aircraft, of an unlad n weight >15000kg",14624.589,2069/70,666.564,13958.02,2094.0,113.12,5.68,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,30,30049090,Other - Medicaments put up in measured doss or in forms or packing for retail sale,14695.991,2069/70,1399.415,13296.58,950.2,113.12,2.4,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84742000,"Crushing or grinding machines for earth, s one, ores, etc",9737.018,2069/70,659.644,9077.37,1376.1,113.12,3.62,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,07,07131000,"Dried peas, shelled whether or not skinned or split",10052.238,2069/70,1118.93,8933.31,798.4,113.12,1.96,False,True,True,Unusually High
+2012,2069/70,2012/13,Import,10,10063000,"Semi-milled or wholly milled rice, whether or not polished or glazed",8387.477,2065/66,1513.283,6874.19,454.3,113.12,0.98,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,27,27132000,Petroleum bitumen,7610.237,2069/70,1053.988,6556.25,622.0,113.12,1.46,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,84,84713010,Laptop and note book,6210.089,2076/77,164.741,6045.35,3669.6,113.12,10.2,True,True,True,Unusually High
+2012,2069/70,2012/13,Import,10,10059000,Maize (corn) (excl seed),4899.016,2065/66,242.491,4656.52,1920.3,113.12,5.18,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,10,10063010,"Basmati Rice Semi-milled or wholly milled rice, whether or not polished or glazed",4829.424,2076/77,203.896,4625.53,2268.6,113.12,6.18,True,True,True,Unusually High
+2012,2069/70,2012/13,Import,23,23040000,"Oil-cake and other solid residues, of soyabean",5138.483,2065/66,944.874,4193.61,443.8,113.12,0.95,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,72,72011000,"Non-alloy pig iron containing, =<05% phos p orus, in pigs, blocks or other primer",4071.069,2076/77,496.631,3574.44,719.7,113.12,1.74,False,True,True,Unusually High
+2022,2079/80,2022/23,Export,53,53101000,Unbleached woven fabrics of jute or of oth r textile bast fibre of heading 5303.,3723.722,2076/77,312.765,3410.96,1090.6,66.06,5.46,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,87,87042300,"Goods vehicles, with diesel or semi-diesel engines, gvw >20tonnes",4013.235,2069/70,631.652,3381.58,535.4,113.12,1.21,False,True,True,Unusually High
+2012,2069/70,2012/13,Import,15,15121100,Crude sunflower oil,3680.466,2065/66,324.752,3355.71,1033.3,113.12,2.64,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,85,85176230,Router,3385.797,2076/77,229.777,3156.02,1373.5,113.12,3.61,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84295200,Self-propelled bulldozers with a 360o r evo ving superstructure,3200.126,2069/70,111.076,3089.05,2781.0,113.12,7.65,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,09,09041100,Dried pepper neither crushed nor ground,3829.276,2069/70,862.239,2967.04,344.1,113.12,0.66,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,33,33049990,Other beauty or make up preparetions,3134.919,2076/77,173.791,2961.13,1703.8,113.12,4.56,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,73,73089000,"Structures and parts of structures, nes, o iron or steel",3624.389,2069/70,770.347,2854.04,370.5,113.12,0.74,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,39,39014000,"Ethylene-alpha-olefin copolymers, having a specific gravity of less than 0.94",3402.116,2076/77,654.049,2748.07,420.2,113.12,0.88,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,38,38220000,Diagnostic or labreagents on a backing; p r pared diagnostic or labreagents excl.,2979.975,2069/70,303.142,2676.83,883.0,113.12,2.21,True,True,True,Unusually High
+2022,2079/80,2022/23,Export,72,72107000,"Rolled iron/steel, width >=600mm, painted, varnished or coated with plastics",2892.505,2076/77,239.725,2652.78,1106.6,66.06,5.54,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,08,08041000,"Dates, fresh or dried",2722.418,2069/70,92.656,2629.76,2838.2,113.12,7.81,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,73,73082000,Towers and lattice masts of iron or steel,3083.613,2069/70,648.258,2435.35,375.7,113.12,0.75,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,72,72202000,"Cold-rolled stainless steel, <600mm width",2368.673,2069/70,85.123,2283.55,2682.6,113.12,7.37,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,90,90181300,Other Magnetic Resonance imaging Machine,2527.406,2076/77,280.062,2247.34,802.4,113.12,1.98,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,85,85177000,"Parts of telephone, cell phone&other for t ansmior reception of voice,images,oth",2480.45,2069/70,233.607,2246.84,961.8,113.12,2.43,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,85,85359000,"Other apparatus for switching electrica l c rcuits, >1000 V, nes.",2352.168,2076/77,259.663,2092.5,805.9,113.12,1.99,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,07,07133100,"Dried beans, shelled whether or not skinned or split",2082.168,2069/70,188.624,1893.54,1003.9,113.12,2.55,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,85,85446000,"Electric conductors, nes, for a voltage >1 00 V.",2103.792,2069/70,213.462,1890.33,885.6,113.12,2.21,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,30,30022000,Vaccines for human medicine,2135.338,2069/70,245.046,1890.29,771.4,113.12,1.89,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,48,48115910,Aseptic packaging paper bleached weighing less than 150 gm per square meter,1950.022,2076/77,69.575,1880.45,2702.8,113.12,7.42,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,96,96190030,Diaper,1928.779,2076/77,109.273,1819.51,1665.1,113.12,4.45,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,19,19019090,"Food prep's of goods of hdgs 0401-0404 or of flour, meal, etc not cont'g cocoa",1954.356,2076/77,198.907,1755.45,882.5,113.12,2.21,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,87,87032290,Other vehicle (Petrol engine) capacity >1000CC to <=1500CC,1908.17,2076/77,174.434,1733.74,993.9,113.12,2.53,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,48,48025500,"Paper & paperboard weighing 40 g/m2 or mor but not more than 150 g/m2, in rolls",1936.708,2069/70,220.51,1716.2,778.3,113.12,1.91,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,32,32091010,Acrylic Emulsion,1790.225,2076/77,86.915,1703.31,1959.7,113.12,5.29,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,88,88021200,Helicopters of an unladen weight >2000kg . .,1847.628,2069/70,162.762,1684.87,1035.2,113.12,2.64,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84501100,"Fully-automatic washing machines, capacity <10kg",1883.749,2069/70,222.087,1661.66,748.2,113.12,1.82,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84182100,Compression-type household refrigerators . .,2139.284,2069/70,501.343,1637.94,326.7,113.12,0.61,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,72,72162100,"L sections of iron/steel, hot-rolled, < 80m high",1789.674,2069/70,156.415,1633.26,1044.2,113.12,2.67,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,85,85371000,"Boards equipped with two or more appara tus of 8535 or 8536, voltage =<1000 V",1916.663,2069/70,303.388,1613.28,531.8,113.12,1.2,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,72,72023000,Ferro-silico-manganese,2001.816,2076/77,397.759,1604.06,403.3,113.12,0.83,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,38,38089190,Balinalima paryog hune Kitnashak Bisadiharoo,1795.376,2069/70,193.644,1601.73,827.2,113.12,2.05,True,True,True,Unusually High
+2008,2065/66,2008/09,Import,88,88021200,Helicopters of an unladen weight >2000kg . .,1892.843,2064/65,324.09,1568.75,484.0,113.12,1.06,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,85,85447000,Optical fibre cables made up of individual y sheathed fibres,1695.778,2069/70,200.643,1495.14,745.2,113.12,1.81,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,18,18069090,"Other Chocolate, etc, containing cocoa, not in blocks, slabs or bars, nes.",1511.007,2076/77,50.258,1460.75,2906.5,113.12,8.01,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,11,11071000,Malt not roasted,1707.044,2076/77,258.729,1448.32,559.8,113.12,1.28,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,62,62034200,"Men's or boys' trousers, bib & brace overa l, breeches & shorts of cotton",1727.976,2069/70,327.971,1400.0,426.9,113.12,0.9,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,39,39202090,"Other plates, sheets, film, foil and strip, of propylene",1483.946,2076/77,95.461,1388.48,1454.5,113.12,3.85,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,62,62114220,"Saree, Lungi & Dhoti women's or girls' of cotton",1670.642,2076/77,302.813,1367.83,451.7,113.12,0.97,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,07,07134090,"Red lentils (except Unskinned, unsplit)",1725.234,2076/77,370.841,1354.39,365.2,113.12,0.72,False,True,True,Unusually High
+2019,2076/77,2019/20,Export,56,56029000,"other Felt, whether or not impregnated, coated, covered or laminated. nes .",1775.978,2069/70,441.564,1334.41,302.2,66.06,1.26,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,87,87120090,Other Bicycle & cycle (including trycycle) not motorized,1446.388,2076/77,113.853,1332.54,1170.4,113.12,3.03,True,True,True,Unusually High
+2022,2079/80,2022/23,Export,44,44123100,With at least one outer ply of tropical woo specified in Subhead. Note 2 to this,1422.562,2069/70,101.95,1320.61,1295.4,66.06,6.55,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,85,85176290,Other appartus for transmission or reception of voice image or other data,1511.118,2076/77,194.671,1316.45,676.2,113.12,1.61,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,72,72163100,"U sections of iron/steel, hot-rolled, > =80 m high",1513.986,2069/70,208.957,1305.03,624.5,113.12,1.47,False,True,True,Unusually High
+2008,2065/66,2008/09,Import,39,39269090,Other articles of plastics nes,1361.165,2064/65,84.809,1276.36,1505.0,113.12,3.99,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,62,62104000,"Other men's or boys' garments made up of f brics of 5903, 5906 or 5907",1473.913,2069/70,198.808,1275.1,641.4,113.12,1.51,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,88,88023000,"Aeroplanes and other aircraft, of an unlad n weight >2000kg but =<15000kg",1527.309,2069/70,253.545,1273.76,502.4,113.12,1.12,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,73,73262000,"Articles of iron or steel wire, nes",1435.596,2076/77,205.597,1230.0,598.3,113.12,1.39,False,True,True,Unusually High
+2012,2069/70,2012/13,Export,64,64041900,"Sports footwear, with rubber or plastic soles and textile uppers",1628.941,2065/66,434.141,1194.8,275.2,66.06,1.11,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,55,55121900,"Other woven fabrics, >=85% polyester stapl fibres",1474.94,2069/70,300.279,1174.66,391.2,113.12,0.8,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,27,27131100,"Petroleum coke, not calcined",1421.756,2069/70,264.603,1157.15,437.3,113.12,0.93,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,87,87042290,"Others, g.v.w. exceeding 5 tonnes but not exceeding 20 tonnes",1218.987,2069/70,73.312,1145.68,1562.7,113.12,4.16,True,True,True,Unusually High
+2019,2076/77,2019/20,Export,23,23091000,"Dog or cat food, put up for retail sale",1228.356,2069/70,108.374,1119.98,1033.4,66.06,5.15,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,60,60063200,"Dyed kintted or crocheted fabrics of synth tic fibres, nes.",1189.97,2069/70,73.218,1116.75,1525.2,113.12,4.05,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,71,71131910,"Jewellery of Gold, including parts",1170.238,2076/77,56.833,1113.4,1959.1,113.12,5.29,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,08,08051000,"Oranges, fresh or dried",1207.035,2069/70,119.799,1087.24,907.6,113.12,2.28,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,29,29419000,"Other antibiotics, nes",1338.962,2069/70,294.553,1044.41,354.6,113.12,0.69,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,23,23024000,"Brans, sharps and other residues of other cereals",1073.881,2069/70,78.12,995.76,1274.7,113.12,3.33,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,10,10051000,Maize (corn) seed,1146.097,2069/70,162.474,983.62,605.4,113.12,1.41,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,72,72101200,"Flat-rolled iron/steel, width >=600mm, <0 5 m thickness, clad, plated or coated w",1037.323,2069/70,70.966,966.36,1361.7,113.12,3.58,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84314900,"Parts of machinery of 8426, 8429 and 84 30, nes",1195.052,2069/70,255.959,939.09,366.9,113.12,0.73,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,64,64021900,"Sport footwear, nes, of rubber or plastics",1136.132,2069/70,197.647,938.49,474.8,113.12,1.04,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,62,62114320,"Saree, lungi & dhoti women's or girls' or manmade fibres",1019.654,2076/77,85.345,934.31,1094.7,113.12,2.81,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,76,76129000,"Aluminium casks, drums, etc, nes (excl fo r gas), <300 l",1156.398,2076/77,232.253,924.14,397.9,113.12,0.82,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,08,08109000,"Other fruit, fresh, nes",1031.916,2069/70,113.134,918.78,812.1,113.12,2.0,True,True,True,Unusually High
+2008,2065/66,2008/09,Import,17,17011110,Sugar,1031.373,2064/65,118.402,912.97,771.1,113.12,1.89,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,64,64059000,"Footwear, nes",1089.775,2069/70,203.196,886.58,436.3,113.12,0.93,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,84,84452000,Textile spinning machines .,1013.365,2076/77,127.386,885.98,695.5,113.12,1.67,False,True,True,Unusually High
+2008,2065/66,2008/09,Import,84,84743100,Concrete or mortar mixers .,1107.229,2064/65,224.856,882.37,392.4,113.12,0.8,False,True,True,Unusually High
+2012,2069/70,2012/13,Import,85,85291000,Aerials and aerial reflectors of all kinds and parts thereof,987.601,2065/66,128.838,858.76,666.5,113.12,1.59,False,True,True,Unusually High
+2022,2079/80,2022/23,Export,55,55101100,"Single yarn (other than sewing thread), wi h >=85% artificial staple fibres, npr",922.765,2076/77,64.067,858.7,1340.3,66.06,6.79,True,True,True,Unusually High
+2019,2076/77,2019/20,Export,61,61101200,"Jerseys,pullovers,cardigans,waistcoats&sim lar articles of Kashmir(cashmere) goa",1062.692,2069/70,207.473,855.22,412.2,66.06,1.84,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84212300,Oil or petrol-filters for internal combust on engines,1064.692,2069/70,217.587,847.1,389.3,113.12,0.79,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,96,96190010,Sanitary towel (Pad),917.92,2076/77,78.499,839.42,1069.3,113.12,2.74,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,34,34012010,Sodium Fatty Acid Salt (Soap Noodles),938.946,2076/77,124.932,814.01,651.6,113.12,1.54,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,85,85372000,"Boards equipped with two or more appara tus of 8535 or 8536, voltage >1000 V.",997.383,2069/70,186.041,811.34,436.1,113.12,0.93,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,94,94069090,Fabricated buildings of others,907.858,2076/77,113.138,794.72,702.4,113.12,1.69,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,73,73181500,"Screws and bolts of iron or steel, nes",957.811,2069/70,165.971,791.84,477.1,113.12,1.04,False,True,True,Unusually High
+2008,2065/66,2008/09,Import,07,07134000,"Dried Lentils,Whole",873.454,2064/65,83.072,790.38,951.4,113.12,2.4,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,30,30043100,"Medicaments of insulin, for retail sale",849.08,2069/70,62.852,786.23,1250.9,113.12,3.26,True,True,True,Unusually High
+2012,2069/70,2012/13,Import,82,82122000,Safety razor blades (incl razor blades bl a ks in strips),891.456,2065/66,108.746,782.71,719.8,113.12,1.74,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,33,33059090,Other preparations for use on the hair,828.133,2076/77,51.989,776.14,1492.9,113.12,3.96,True,True,True,Unusually High
+2012,2069/70,2012/13,Import,01,01042000,Live goats,978.338,2065/66,205.698,772.64,375.6,113.12,0.75,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,85,85016400,Ac generators (alternators) of an output > 50 kVA,831.489,2069/70,67.167,764.32,1137.9,113.12,2.94,True,True,True,Unusually High
+2022,2079/80,2022/23,Export,92,92060000,"Percussion musical instruments (eg drums, xylophones, cymbals, etc).",962.962,2076/77,203.968,758.99,372.1,66.06,1.63,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,51,51081010,Carded Pasmina (Cashmere Yarn),878.266,2076/77,119.706,758.56,633.7,113.12,1.49,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,85,85176220,Networking switch,844.284,2076/77,96.95,747.33,770.8,113.12,1.89,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,34,34012000,"Soap in other forms, nes .",839.134,2069/70,96.754,742.38,767.3,113.12,1.88,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84109000,"Parts of hydraulic turbines, water wheels ncluding regulators.",896.787,2069/70,167.181,729.61,436.4,113.12,0.93,False,True,True,Unusually High
+2008,2065/66,2008/09,Import,85,85255000,Transmission apparatus (Radio-broadcasting or television),868.692,2064/65,141.366,727.33,514.5,113.12,1.15,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,85,85045000,"Other Inductors, nes .",888.0,2069/70,161.807,726.19,448.8,113.12,0.96,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,85,85042100,"Liquid dielectric transformers, power hand ing capacity =<650kva",848.327,2069/70,133.658,714.67,534.7,113.12,1.21,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,34,34021900,"Organic surface-active agents, (excl soap ) nes",892.317,2069/70,182.715,709.6,388.4,113.12,0.79,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84294000,Self-propelled tamping machines and road-r llers,763.349,2069/70,68.099,695.25,1020.9,113.12,2.6,True,True,True,Unusually High
+2022,2079/80,2022/23,Export,23,23024000,"Brans, sharps and other residues of other cereals",884.242,2076/77,193.913,690.33,356.0,66.06,1.54,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,33,33049910,Face Cream,780.581,2076/77,94.941,685.64,722.2,113.12,1.75,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,85,85444900,"Electric conductors, nes, for a voltage <= 000V, not fitted with connectors.",820.889,2069/70,140.304,680.58,485.1,113.12,1.07,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,10,10061010,Seed of Paddy Rice,756.393,2076/77,78.803,677.59,859.9,113.12,2.14,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,40,40114000,"New pneumatic tyres, of rubber of a kind used on motorcycles",836.939,2069/70,166.245,670.69,403.4,113.12,0.83,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,85,85142000,Furnaces and ovens functioning by inductio or dielectric loss,855.317,2076/77,186.94,668.38,357.5,113.12,0.7,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,61,61101900,"Other jerseys,pullovers,cardigans,waistcoa s&similar articles,knitted or crochet",711.591,2069/70,50.475,661.12,1309.8,113.12,3.43,True,True,True,Unusually High
+2022,2079/80,2022/23,Export,09,09101110,Fresh Ginger nither crushed nor ground,884.325,2076/77,234.502,649.82,277.1,66.06,1.12,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,72,72199000,"Flat-rolled products of stainless steel, > 600mm wide, nes.",762.788,2076/77,116.195,646.59,556.5,113.12,1.27,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,72,72107000,"Rolled iron/steel, width >=600mm, painted, varnished or coated with plastics",749.69,2069/70,105.049,644.64,613.7,113.12,1.44,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,55,55021000,Artificial filament tow Of cellulose acetate,701.058,2076/77,59.714,641.34,1074.0,113.12,2.75,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,33,33059010,Hair Oil,697.779,2076/77,58.133,639.65,1100.3,113.12,2.83,True,True,True,Unusually High
+2022,2079/80,2022/23,Import,52,52093200,"Dyed 3 or 4-thread twill (incl cross twil l , with >=85% cotton, >=200g/m2 by wei",751.286,2076/77,116.337,634.95,545.8,113.12,1.24,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,72,72091700,"Flat/cold-rolled iron/steel, in coils, wid h >=600mm, >=05mm but <=1mm thickness",684.414,2069/70,55.219,629.19,1139.4,113.12,2.94,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,38,38244000,"Prepared additives for cements, mortars orconcretes",805.564,2069/70,187.008,618.56,330.8,113.12,0.62,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,08,08061000,Fresh grapes,782.752,2069/70,174.016,608.74,349.8,113.12,0.68,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84551000,Tube mills .,679.273,2069/70,72.327,606.95,839.2,113.12,2.08,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,30,30029010,Diagnostics Kits .,687.018,2069/70,84.493,602.53,713.1,113.12,1.72,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,08,08055000,"Lemons ( Cirtus limon, Cirtus limonum) and limes (Cirtus aurantifolia. Cirtus lat",684.91,2069/70,86.982,597.93,687.4,113.12,1.65,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,23,23069000,"Til Ko Pina, Oil cake",653.874,2076/77,56.418,597.46,1059.0,113.12,2.71,True,True,True,Unusually High
+2019,2076/77,2019/20,Import,08,08013200,"Cashew nuts, without shell, fresh or dried",706.605,2069/70,116.069,590.54,508.8,113.12,1.13,False,True,True,Unusually High
+2022,2079/80,2022/23,Export,55,55092200,"Multiple or cabled yarn, with >=85% polyes er staple fibres, nprs",802.787,2076/77,213.701,589.09,275.7,66.06,1.12,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,85,85043300,"Transformers, nes, power handling capacity 16-500kva",699.457,2069/70,111.978,587.48,524.6,113.12,1.18,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,90,90181200,Ultrasonic scanning apparatus .,706.129,2069/70,159.618,546.51,342.4,113.12,0.66,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,33,33059020,Hair dye or colour,622.083,2076/77,79.846,542.24,679.1,113.12,1.62,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,73,73239300,"Table, kitchen or household articles of st inless steel",686.77,2069/70,162.667,524.1,322.2,113.12,0.6,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,68,68091100,"Boards, sheets, tiles, of plaster, r einfor ed with paper or paperboard only.",579.884,2069/70,74.342,505.54,680.0,113.12,1.63,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,52,52051200,"Uncombed single cotton yarn, with >=85% co ton, nprs, >14mn but <=43mn",599.609,2076/77,95.044,504.57,530.9,113.12,1.2,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,39,39172100,"Tubes, pipes and hoses, rigid, of polymers of ethylene.",599.069,2069/70,97.442,501.63,514.8,113.12,1.15,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,44,44089000,"Veneer sheets and sheets for plywood and o her wood, =<6mm thick, nes",563.368,2069/70,77.407,485.96,627.8,113.12,1.48,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84729000,"Office machines, nes(incl coin-sorting/co u ting/wrapping machines)",598.384,2069/70,119.032,479.35,402.7,113.12,0.83,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,08,08021200,"Almonds without shells, fresh or dried",600.457,2069/70,122.46,478.0,390.3,113.12,0.79,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,90,90278000,"Other instruments and apparatus for physic l or chemical analysis, nes",576.253,2069/70,103.088,473.17,459.0,113.12,0.99,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,42,42021200,"Trunks, suit-cases, etc, With outer surface of plastics or of textile materials",611.694,2076/77,141.96,469.73,330.9,113.12,0.62,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,07,07020000,Tomatoes fresh or chilled,531.663,2069/70,63.275,468.39,740.2,113.12,1.8,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,52,52121200,"Bleached woven fabrics of cotton, =<200g/m by weight, nes",570.705,2069/70,112.898,457.81,405.5,113.12,0.84,False,True,True,Unusually High
+2008,2065/66,2008/09,Import,72,72149990,"Other re-rollable bar & rod, nes .",520.043,2064/65,65.502,454.54,693.9,113.12,1.67,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84261100,Overhead travelling cranes on fixed suppor .,549.5,2069/70,95.295,454.2,476.6,113.12,1.04,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,39,39042100,Non-plasticised poly(vinyl chloride) mixed in primary forms,535.669,2069/70,86.046,449.62,522.5,113.12,1.17,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84134000,Concrete pumps .,532.624,2069/70,85.84,446.78,520.5,113.12,1.17,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84191900,"Instantaneous or storage water heaters, no -electric, nes",580.648,2069/70,138.391,442.26,319.6,113.12,0.59,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,70,70051000,"Non-wired unworked sheets of float/ground/ olished glass, with absorbant layer",560.935,2069/70,118.823,442.11,372.1,113.12,0.74,False,True,True,Unusually High
+2008,2065/66,2008/09,Import,71,71049000,"Synthetic or reconstructed precious or sem -precious stones, worked but not seta",505.695,2064/65,71.242,434.45,609.8,113.12,1.42,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,60,60062200,Dyed kintted or crocheted fabrics of cotto nes,536.645,2076/77,103.044,433.6,420.8,113.12,0.88,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,94,94042900,"Mattresses of other materials, nes .",516.021,2069/70,84.894,431.13,507.8,113.12,1.13,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84672900,"Other tools, with self-contanied electric otor.",536.67,2069/70,106.351,430.32,404.6,113.12,0.84,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,08,08045000,"Guavas, mangoes and mangosteens, fresh or dried.",554.084,2069/70,124.864,429.22,343.8,113.12,0.66,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,39,39201090,"other plates, sheets, film, foil and strip, of ethylene polymer",495.824,2076/77,73.591,422.23,573.8,113.12,1.32,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,55,55095100,"Other yarn, <85% polyester staple fibres, ith artificial staple fibres, nprs",530.345,2076/77,111.911,418.43,373.9,113.12,0.75,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84292000,Self-propelled graders and levellers . .,505.818,2069/70,91.204,414.61,454.6,113.12,0.98,False,True,True,Unusually High
+2012,2069/70,2012/13,Import,90,90283000,Electricity meters .,525.592,2065/66,114.214,411.38,360.2,113.12,0.71,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,90,90158000,"Other instruments and appliances for meteo ological purposes, nes",454.462,2069/70,51.441,403.02,783.5,113.12,1.92,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,71,71022100,"Industrial diamonds unworked or simply sawn, cleaved or bruted",468.147,2076/77,68.511,399.64,583.3,113.12,1.35,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,84,84431100,"Offset printing machinery, reelfed .",489.394,2076/77,90.529,398.86,440.6,113.12,0.94,False,True,True,Unusually High
+2022,2079/80,2022/23,Export,11,11010000,Wheat or meslin flour except maida,452.185,2076/77,56.576,395.61,699.3,66.06,3.37,True,True,True,Unusually High
+2012,2069/70,2012/13,Export,30,30039040,"Battisa, Draskchhyasab, Trifala, Kabjahar, Chyawanprash, Keshari Jiwan including",483.912,2065/66,96.005,387.91,404.1,66.06,1.8,False,True,True,Unusually High
+2012,2069/70,2012/13,Import,59,59069900,"Rubberized textile fabrics, nes",479.049,2065/66,94.409,384.64,407.4,113.12,0.84,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,29,29181400,Citric acid,468.281,2076/77,87.473,380.81,435.3,113.12,0.92,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,39,39233010,Pet bottle (bottle pre-form) of plastics,466.844,2076/77,87.045,379.8,436.3,113.12,0.93,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84778000,"Machinery for working rubber/plastics or m king products thereof, nes",451.839,2069/70,76.76,375.08,488.6,113.12,1.08,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,85,85285210,Monitor having diagnal lenth upto 23 inch design for use of heading 8471,453.344,2076/77,79.152,374.19,472.7,113.12,1.03,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,39,39204990,"Other plates, sheets, film, foil and strip, of polymer, >6%",427.703,2076/77,54.683,373.02,682.1,113.12,1.63,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,12,12099190,Seed of other vegetables,434.878,2076/77,62.323,372.56,597.8,113.12,1.39,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,85,85462000,Ceramic electrical insulators,435.914,2069/70,66.439,369.48,556.1,113.12,1.27,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,80,80070000,"Other articles of tin, nes .",454.976,2069/70,89.634,365.34,407.6,113.12,0.84,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,48,48109200,Other paper paperboard: multi-ply,448.49,2069/70,85.881,362.61,422.2,113.12,0.89,False,True,True,Unusually High
+2012,2069/70,2012/13,Import,94,94032000,"Metal furniture, nes (excl seats and iron i g table).",430.895,2065/66,74.41,356.48,479.1,113.12,1.05,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,54,54023300,"Textured yarn of polyesters, nprs",406.953,2069/70,58.584,348.37,594.7,113.12,1.38,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,87,87032490,Ambulace & Sabbahan,399.757,2076/77,51.834,347.92,671.2,113.12,1.6,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,35,35061000,"Products put up as glues or adhesives for retail sale, =<1kg",432.732,2069/70,85.946,346.79,403.5,113.12,0.83,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,87,87033300,Vehicles of a cylinder capacity exceeding 2500 cc,444.69,2069/70,98.017,346.67,353.7,113.12,0.69,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,87,87033390,Other vehicle (Diesel engine) capacity >2500CC,414.064,2076/77,68.584,345.48,503.7,113.12,1.12,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,44,44182000,"Doors and their frames and thresholds, of ood.",424.122,2069/70,78.987,345.14,437.0,113.12,0.93,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,38,38089400,Disinfectants .,444.725,2069/70,102.951,341.77,332.0,113.12,0.63,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,39,39019000,"Other polymers of ethylene, in primary forms, nes",405.141,2076/77,69.262,335.88,484.9,113.12,1.07,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,96,96131000,"Pocket lighters, gas fuelled, non-refillable",413.841,2069/70,78.221,335.62,429.1,113.12,0.91,False,True,True,Unusually High
+2022,2079/80,2022/23,Export,15,15121900,Sunflower-seed and safflower oil (excl. crude) and fractions thereof,441.837,2076/77,107.01,334.83,312.9,66.06,1.31,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,04,04022990,"Others- Milk Powder, Granuals or other solid form fat containt exceeding 1.5%",428.141,2076/77,100.508,327.63,326.0,113.12,0.61,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,38,38249990,Other chemical products and preparations of the chemical or allied industries,380.637,2076/77,54.03,326.61,604.5,113.12,1.41,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,94,94059900,"Parts (excl of glass or plastics) of lamp s and lighting fittings, etc",428.742,2076/77,102.53,326.21,318.2,113.12,0.59,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,94,94038900,"Furniture of other materials, (excel bamboo & rattan)",370.926,2069/70,59.298,311.63,525.5,113.12,1.18,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84213100,Intake air filters for internal combustion engines,357.979,2069/70,53.451,304.53,569.7,113.12,1.31,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,52,52051100,"Uncombed single cotton yarn, with >=85% co ton, nprs, <=14mn",394.733,2076/77,94.277,300.46,318.7,113.12,0.59,False,True,True,Unusually High
+2012,2069/70,2012/13,Import,30,30021000,"Antisera,other blood fractions and immunolo ical products,",357.577,2065/66,58.416,299.16,512.1,113.12,1.14,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,30,30021500,"-- Immul prdts, put up in mrsd doses or in forms or pkgs for retail sale",354.765,2076/77,59.145,295.62,499.8,113.12,1.11,False,True,True,Unusually High
+2012,2069/70,2012/13,Import,84,84322900,"Harrows (excl disc harrows), scarifiers, c ltivators, weeders and hoes",360.864,2065/66,66.827,294.04,440.0,113.12,0.94,False,True,True,Unusually High
+2008,2065/66,2008/09,Import,09,09101000,Raw Ginger,373.703,2064/65,80.439,293.26,364.6,113.12,0.72,False,True,True,Unusually High
+2022,2079/80,2022/23,Export,73,73063000,"Other tubes,pipes&hollow profile, welded,o circular crosssection,of iron/nonall",365.885,2076/77,73.352,292.53,398.8,66.06,1.77,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,76,76071900,"Aluminium foil, =<02mm thick, not backed ( xcl rolled).",362.851,2069/70,72.68,290.17,399.2,113.12,0.82,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,19,19021900,"Uncooked pasta, not containing eggs, not stuffed",367.791,2069/70,83.782,284.01,339.0,113.12,0.65,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,85,85044010,AC/DC Flat charger for electric vehicles,338.572,2076/77,60.694,277.88,457.8,113.12,0.99,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,29,29071100,Phenol (hydroxybenzene) and its salts,325.871,2076/77,51.764,274.11,529.5,113.12,1.19,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,85,85161000,Electric instantaneous or storage water he ters and immersion heaters,344.819,2069/70,78.208,266.61,340.9,113.12,0.65,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,85,85143000,"Industrial or laboratory furnaces and oven , nes",330.475,2076/77,66.512,263.96,396.9,113.12,0.81,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,69,69022000,"Refractory bricks, blocks, >50% silica (Si 3) or alumina (Al2O3)",310.901,2069/70,52.847,258.05,488.3,113.12,1.08,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,85,85369000,"Apparatus for switching electrical circ uit , nes, =<1000 V",320.45,2069/70,64.271,256.18,398.6,113.12,0.82,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84021200,Watertube boilers with a steam production <45t/hour,301.925,2069/70,53.247,248.68,467.0,113.12,1.01,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,48,48191090,"Cartons, boxes and cases, of corrugated pa er or paperboard",309.013,2076/77,61.902,247.11,399.2,113.12,0.82,False,True,True,Unusually High
+2012,2069/70,2012/13,Import,38,38089110,"Products for killing mosquito, cockroach and like household insects",312.858,2065/66,67.235,245.62,365.3,113.12,0.72,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,69,69029000,"Refractory bricks, blocks, tiles, etc, nes",315.485,2069/70,69.932,245.55,351.1,113.12,0.68,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,52,52095900,"Printed woven cotton fabrics, with >=85% c tton, >200g/m2 by weight",317.86,2069/70,73.57,244.29,332.1,113.12,0.63,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84792000,Machinery for the extraction or preparation of animal or fixed vegetable or microbial,300.193,2069/70,56.61,243.58,430.3,113.12,0.91,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,83,83014000,"Locks of base metal, nes . .",294.17,2069/70,52.705,241.47,458.2,113.12,0.99,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,17,17019990,"Cane or beet sugar, in solid form, nes",309.133,2076/77,67.767,241.37,356.2,113.12,0.7,False,True,True,Unusually High
+2012,2069/70,2012/13,Import,37,37011000,"Photographic plates & film for x-ray, in the flat, unexposed.",313.405,2065/66,73.396,240.01,327.0,113.12,0.61,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84799000,"Parts of machines heading 8479 having ind i idual functions, nes.",301.824,2069/70,61.826,240.0,388.2,113.12,0.79,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,84,84099110,Parts for spark-ignition internal combustion piston engines Of motor vehicle,314.6,2076/77,75.77,238.83,315.2,113.12,0.58,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,11,11072000,Roasted malt,290.099,2069/70,56.879,233.22,410.0,113.12,0.85,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,84,84819000,Parts of valves and similar appliances of 481,301.997,2069/70,71.013,230.98,325.3,113.12,0.61,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,19,19041000,Prepared foods obtained by the swelling or roasting of cereals.,303.701,2069/70,73.378,230.32,313.9,113.12,0.58,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,85,85043100,"Transformers, nes, power handling capacity =<1kva",286.073,2069/70,56.723,229.35,404.3,113.12,0.83,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,26,26011100,Non-agglomerated iron ores and concentrate,298.766,2069/70,72.149,226.62,314.1,113.12,0.58,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,25,25181000,Dolomite not calcined or sintered,283.663,2069/70,57.073,226.59,397.0,113.12,0.81,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,34,34022000,"Washing and cleaning preparations, put up or retail sale",277.375,2069/70,50.968,226.41,444.2,113.12,0.95,False,True,True,Unusually High
+2012,2069/70,2012/13,Import,84,84433200,"Other machine, printing, copying or fax etc connecting with PC or on network",272.559,2065/66,52.366,220.19,420.5,113.12,0.88,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,39,39199000,"Other self-adhesive plates, tape, strip, f il of plastics, nes.",283.598,2069/70,64.211,219.39,341.7,113.12,0.66,False,True,True,Unusually High
+2012,2069/70,2012/13,Import,84,84335200,"Threshing machinery for agricultural produ e, nes",267.467,2065/66,53.486,213.98,400.1,113.12,0.82,False,True,True,Unusually High
+2012,2069/70,2012/13,Import,03,03019900,Other live fish,279.518,2065/66,66.214,213.3,322.1,113.12,0.6,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,38,38089490,Other Disinfectants,264.273,2076/77,53.1,211.17,397.7,113.12,0.82,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,90,90221400,"Apparatus based on the use of X-rays, nes , for medical, surgical or veterinary u",265.484,2069/70,56.127,209.36,373.0,113.12,0.75,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,33,33030000,Perfumes and toilet waters,270.539,2069/70,64.016,206.52,322.6,113.12,0.6,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,84,84433900,"Other - Printers, coppiers, fax .",257.553,2076/77,55.258,202.3,366.1,113.12,0.73,False,True,True,Unusually High
+2019,2076/77,2019/20,Import,90,90330000,"Parts and accessories, nes, for machines, ppliances, etc, of chapter 90",238.199,2069/70,55.508,182.69,329.1,113.12,0.62,False,True,True,Unusually High
+2022,2079/80,2022/23,Import,76,76041010,Aluminium Profiles not alloyed,217.17,2076/77,50.154,167.02,333.0,113.12,0.63,False,True,True,Unusually High

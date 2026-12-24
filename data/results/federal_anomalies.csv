@@ -1,0 +1,56 @@
+Table,Item,BS_Year,AD_Year,Measure,Unit,Value,Start_Year_AD,Series_Mean,Z_Score,Z_Flag,IQR_Flag,Is_Anomaly,Anomaly_Reason
+Actual_Federal_Government_Expenditure,Capital,2068/69,2011/12,Actual_To_Budget_Percent,Percent,70.78,2011,67.6,0.31,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Capital,2069/70,2012/13,Actual_To_Budget_Percent,Percent,82.56,2012,67.6,1.44,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Capital,2070/71,2013/14,Actual_To_Budget_Percent,Percent,78.37,2013,67.6,1.03,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Capital,2071/72,2014/15,Actual_To_Budget_Percent,Percent,76.09,2014,67.6,0.82,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Capital,2072/73,2015/16,Actual_To_Budget_Percent,Percent,59.01,2015,67.6,-0.83,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Capital,2073/74,2016/17,Actual_To_Budget_Percent,Percent,66.92,2016,67.6,-0.07,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Capital,2074/75,2017/18,Actual_To_Budget_Percent,Percent,80.77,2017,67.6,1.27,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Capital,2075/76,2018/19,Actual_To_Budget_Percent,Percent,76.93,2018,67.6,0.9,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Capital,2076/77,2019/20,Actual_To_Budget_Percent,Percent,46.34,2019,67.6,-2.04,True,False,True,Unusually Low
+Actual_Federal_Government_Expenditure,Capital,2077/78,2020/21,Actual_To_Budget_Percent,Percent,64.69,2020,67.6,-0.28,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Capital,2078/79,2021/22,Actual_To_Budget_Percent,Percent,57.6,2021,67.6,-0.96,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Capital,2079/80,2022/23,Actual_To_Budget_Percent,Percent,61.68,2022,67.6,-0.57,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Capital,2080/81,2023/24,Budget_Execution_Percent,Percent,62.09,2023,67.6,-0.53,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Capital,2081/82,2024/25,Budget_Execution_Percent,Percent,62.55,2024,67.6,-0.49,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Financing,2068/69,2011/12,Actual_To_Budget_Percent,Percent,97.02,2011,86.15,1.06,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Financing,2069/70,2012/13,Actual_To_Budget_Percent,Percent,94.81,2012,86.15,0.84,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Financing,2070/71,2013/14,Actual_To_Budget_Percent,Percent,82.35,2013,86.15,-0.37,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Financing,2071/72,2014/15,Actual_To_Budget_Percent,Percent,100.89,2014,86.15,1.44,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Financing,2072/73,2015/16,Actual_To_Budget_Percent,Percent,84.28,2015,86.15,-0.18,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Financing,2073/74,2016/17,Actual_To_Budget_Percent,Percent,91.71,2016,86.15,0.54,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Financing,2074/75,2017/18,Actual_To_Budget_Percent,Percent,85.29,2017,86.15,-0.08,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Financing,2075/76,2018/19,Actual_To_Budget_Percent,Percent,97.92,2018,86.15,1.15,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Financing,2076/77,2019/20,Actual_To_Budget_Percent,Percent,70.24,2019,86.15,-1.55,True,False,True,Unusually Low
+Actual_Federal_Government_Expenditure,Financing,2077/78,2020/21,Actual_To_Budget_Percent,Percent,69.96,2020,86.15,-1.58,True,False,True,Unusually Low
+Actual_Federal_Government_Expenditure,Financing,2078/79,2021/22,Actual_To_Budget_Percent,Percent,70.48,2021,86.15,-1.53,True,False,True,Unusually Low
+Actual_Federal_Government_Expenditure,Financing,2079/80,2022/23,Actual_To_Budget_Percent,Percent,84.79,2022,86.15,-0.13,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Financing,2080/81,2023/24,Budget_Execution_Percent,Percent,87.97,2023,86.15,0.18,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Financing,2081/82,2024/25,Budget_Execution_Percent,Percent,88.37,2024,86.15,0.22,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Recurrent,2068/69,2011/12,Actual_To_Budget_Percent,Percent,91.32,2011,85.48,1.47,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Recurrent,2069/70,2012/13,Actual_To_Budget_Percent,Percent,88.69,2012,85.48,0.81,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Recurrent,2070/71,2013/14,Actual_To_Budget_Percent,Percent,85.88,2013,85.48,0.1,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Recurrent,2071/72,2014/15,Actual_To_Budget_Percent,Percent,85.07,2014,85.48,-0.1,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Recurrent,2072/73,2015/16,Actual_To_Budget_Percent,Percent,76.67,2015,85.48,-2.23,True,False,True,Unusually Low
+Actual_Federal_Government_Expenditure,Recurrent,2074/75,2017/18,Actual_To_Budget_Percent,Percent,86.73,2017,85.48,0.32,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Recurrent,2075/76,2018/19,Actual_To_Budget_Percent,Percent,84.74,2018,85.48,-0.19,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Recurrent,2076/77,2019/20,Actual_To_Budget_Percent,Percent,81.93,2019,85.48,-0.9,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Recurrent,2077/78,2020/21,Actual_To_Budget_Percent,Percent,89.35,2020,85.48,0.98,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Recurrent,2078/79,2021/22,Actual_To_Budget_Percent,Percent,90.07,2021,85.48,1.16,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Recurrent,2079/80,2022/23,Actual_To_Budget_Percent,Percent,83.8,2022,85.48,-0.42,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Recurrent,2080/81,2023/24,Budget_Execution_Percent,Percent,82.04,2023,85.48,-0.87,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Recurrent,2081/82,2024/25,Budget_Execution_Percent,Percent,84.97,2024,85.48,-0.13,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Total,2068/69,2011/12,Actual_To_Budget_Percent,Percent,88.12,2011,81.58,1.3,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Total,2069/70,2012/13,Actual_To_Budget_Percent,Percent,88.59,2012,81.58,1.39,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Total,2070/71,2013/14,Actual_To_Budget_Percent,Percent,84.11,2013,81.58,0.5,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Total,2071/72,2014/15,Actual_To_Budget_Percent,Percent,86.0,2014,81.58,0.88,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Total,2072/73,2015/16,Actual_To_Budget_Percent,Percent,73.34,2015,81.58,-1.64,True,False,True,Unusually Low
+Actual_Federal_Government_Expenditure,Total,2073/74,2016/17,Actual_To_Budget_Percent,Percent,79.82,2016,81.58,-0.35,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Total,2074/75,2017/18,Actual_To_Budget_Percent,Percent,85.01,2017,81.58,0.68,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Total,2075/76,2018/19,Actual_To_Budget_Percent,Percent,84.44,2018,81.58,0.57,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Total,2076/77,2019/20,Actual_To_Budget_Percent,Percent,71.18,2019,81.58,-2.07,True,True,True,Unusually Low
+Actual_Federal_Government_Expenditure,Total,2077/78,2020/21,Actual_To_Budget_Percent,Percent,81.15,2020,81.58,-0.09,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Total,2078/79,2021/22,Actual_To_Budget_Percent,Percent,80.23,2021,81.58,-0.27,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Total,2079/80,2022/23,Actual_To_Budget_Percent,Percent,79.23,2022,81.58,-0.47,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Total,2080/81,2023/24,Budget_Execution_Percent,Percent,79.56,2023,81.58,-0.4,False,False,False,Normal
+Actual_Federal_Government_Expenditure,Total,2081/82,2024/25,Budget_Execution_Percent,Percent,81.34,2024,81.58,-0.05,False,False,False,Normal

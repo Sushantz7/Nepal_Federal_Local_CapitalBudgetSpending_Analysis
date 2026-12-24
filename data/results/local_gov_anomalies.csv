@@ -1,0 +1,220 @@
+Start_Year_AD,BS_Year,AD_Year,Item,Measure,Source_Group,Value,Series_Mean,Z_Score,Z_Flag,IQR_Flag,Is_Anomaly,Anomaly_Reason
+2023,2080/81,2023/24,Complementary Grant-Capital,Actual,Federal Government,4743.61,,,False,False,False,Normal
+2024,2081/82,2024/25,Complementary Grant-Capital,Actual,Federal Government,4478.01,,,False,False,False,Normal
+2023,2080/81,2023/24,Complementary Grant-Capital,Actual,Province Government,4299.02,,,False,False,False,Normal
+2024,2081/82,2024/25,Complementary Grant-Capital,Actual,Province Government,4315.09,,,False,False,False,Normal
+2022,2079/80,2022/23,Complementary Grant-Capital,Actual_Expenditure,Federal Government,4813.12,,,False,False,False,Normal
+2022,2079/80,2022/23,Complementary Grant-Capital,Actual_Expenditure,Provincial government,2822.73,,,False,False,False,Normal
+2023,2080/81,2023/24,Complementary Grant-Capital,Budget,Federal Government,7045.7,,,False,False,False,Normal
+2024,2081/82,2024/25,Complementary Grant-Capital,Budget,Federal Government,6988.0,,,False,False,False,Normal
+2023,2080/81,2023/24,Complementary Grant-Capital,Budget,Province Government,6798.34,,,False,False,False,Normal
+2024,2081/82,2024/25,Complementary Grant-Capital,Budget,Province Government,7009.38,,,False,False,False,Normal
+2022,2079/80,2022/23,Complementary Grant-Capital,Budget_Estimate,Federal Government,7283.0,,,False,False,False,Normal
+2022,2079/80,2022/23,Complementary Grant-Capital,Budget_Estimate,Provincial government,4285.22,,,False,False,False,Normal
+2023,2080/81,2023/24,Complementary Grant-Recurrent,Actual,Province Government,321.02,,,False,False,False,Normal
+2024,2081/82,2024/25,Complementary Grant-Recurrent,Actual,Province Government,222.72,,,False,False,False,Normal
+2022,2079/80,2022/23,Complementary Grant-Recurrent,Actual_Expenditure,Provincial government,2370.96,,,False,False,False,Normal
+2024,2081/82,2024/25,Complementary Grant-Recurrent,Budget,Federal Government,12.0,,,False,False,False,Normal
+2023,2080/81,2023/24,Complementary Grant-Recurrent,Budget,Province Government,489.67,,,False,False,False,Normal
+2024,2081/82,2024/25,Complementary Grant-Recurrent,Budget,Province Government,352.61,,,False,False,False,Normal
+2022,2079/80,2022/23,Complementary Grant-Recurrent,Budget_Estimate,Provincial government,3388.3,,,False,False,False,Normal
+2021,2078/79,2021/22,Complementary grant,Actual_Expenditure,Federal Government,3683.12,,,False,False,False,Normal
+2021,2078/79,2021/22,Complementary grant,Actual_Expenditure,Provincial government,4755.29,,,False,False,False,Normal
+2019,2076/77,2019/20,Complementary grant,Balance,Government of Nepal,1254.89,,,False,False,False,Normal
+2019,2076/77,2019/20,Complementary grant,Balance,Province Government,2280.52,,,False,False,False,Normal
+2021,2078/79,2021/22,Complementary grant,Budget_Estimate,Federal Government,4402.7,,,False,False,False,Normal
+2021,2078/79,2021/22,Complementary grant,Budget_Estimate,Provincial government,5731.1,,,False,False,False,Normal
+2019,2076/77,2019/20,Complementary grant,Disbursement,Government of Nepal,2789.31,,,False,False,False,Normal
+2020,2077/78,2020/21,Complementary grant,Disbursement,Government of Nepal,3820.83,,,False,False,False,Normal
+2019,2076/77,2019/20,Complementary grant,Disbursement,Province Government,3501.18,,,False,False,False,Normal
+2020,2077/78,2020/21,Complementary grant,Disbursement,Province Government,5717.29,,,False,False,False,Normal
+2019,2076/77,2019/20,Complementary grant,Receipt_Or_Transfer,Government of Nepal,4044.2,,,False,False,False,Normal
+2020,2077/78,2020/21,Complementary grant,Receipt_Or_Transfer,Government of Nepal,5088.66,,,False,False,False,Normal
+2019,2076/77,2019/20,Complementary grant,Receipt_Or_Transfer,Province Government,5781.7,,,False,False,False,Normal
+2020,2077/78,2020/21,Complementary grant,Receipt_Or_Transfer,Province Government,7438.4,,,False,False,False,Normal
+2023,2080/81,2023/24,Conditional Grant-Capital,Actual,Federal Government,11923.1,,,False,False,False,Normal
+2024,2081/82,2024/25,Conditional Grant-Capital,Actual,Federal Government,22219.93,,,False,False,False,Normal
+2023,2080/81,2023/24,Conditional Grant-Capital,Actual,Province Government,4122.35,,,False,False,False,Normal
+2024,2081/82,2024/25,Conditional Grant-Capital,Actual,Province Government,8124.35,,,False,False,False,Normal
+2022,2079/80,2022/23,Conditional Grant-Capital,Actual_Expenditure,Federal Government,22481.76,,,False,False,False,Normal
+2022,2079/80,2022/23,Conditional Grant-Capital,Actual_Expenditure,Provincial government,3804.44,,,False,False,False,Normal
+2023,2080/81,2023/24,Conditional Grant-Capital,Budget,Federal Government,16306.36,,,False,False,False,Normal
+2024,2081/82,2024/25,Conditional Grant-Capital,Budget,Federal Government,31589.41,,,False,False,False,Normal
+2023,2080/81,2023/24,Conditional Grant-Capital,Budget,Province Government,4852.86,,,False,False,False,Normal
+2024,2081/82,2024/25,Conditional Grant-Capital,Budget,Province Government,9747.5,,,False,False,False,Normal
+2022,2079/80,2022/23,Conditional Grant-Capital,Budget_Estimate,Federal Government,28572.57,,,False,False,False,Normal
+2022,2079/80,2022/23,Conditional Grant-Capital,Budget_Estimate,Provincial government,4394.46,,,False,False,False,Normal
+2023,2080/81,2023/24,Conditional Grant-Recurrent,Actual,Federal Government,157078.93,,,False,False,False,Normal
+2024,2081/82,2024/25,Conditional Grant-Recurrent,Actual,Federal Government,157850.03,,,False,False,False,Normal
+2023,2080/81,2023/24,Conditional Grant-Recurrent,Actual,Province Government,3757.71,,,False,False,False,Normal
+2024,2081/82,2024/25,Conditional Grant-Recurrent,Actual,Province Government,2631.06,,,False,False,False,Normal
+2022,2079/80,2022/23,Conditional Grant-Recurrent,Actual_Expenditure,Federal Government,162809.97,,,False,False,False,Normal
+2022,2079/80,2022/23,Conditional Grant-Recurrent,Actual_Expenditure,Provincial government,6322.0,,,False,False,False,Normal
+2023,2080/81,2023/24,Conditional Grant-Recurrent,Budget,Federal Government,176306.87,,,False,False,False,Normal
+2024,2081/82,2024/25,Conditional Grant-Recurrent,Budget,Federal Government,178229.57,,,False,False,False,Normal
+2023,2080/81,2023/24,Conditional Grant-Recurrent,Budget,Province Government,4611.65,,,False,False,False,Normal
+2024,2081/82,2024/25,Conditional Grant-Recurrent,Budget,Province Government,3177.34,,,False,False,False,Normal
+2022,2079/80,2022/23,Conditional Grant-Recurrent,Budget_Estimate,Federal Government,180466.46,,,False,False,False,Normal
+2022,2079/80,2022/23,Conditional Grant-Recurrent,Budget_Estimate,Provincial government,7695.93,,,False,False,False,Normal
+2021,2078/79,2021/22,Conditional grant,Actual_Expenditure,Federal Government,173249.59,,,False,False,False,Normal
+2021,2078/79,2021/22,Conditional grant,Actual_Expenditure,Provincial government,7997.51,,,False,False,False,Normal
+2019,2076/77,2019/20,Conditional grant,Balance,Government of Nepal,460.4,,,False,False,False,Normal
+2019,2076/77,2019/20,Conditional grant,Balance,Province Government,1535.11,,,False,False,False,Normal
+2021,2078/79,2021/22,Conditional grant,Budget_Estimate,Federal Government,184192.6,,,False,False,False,Normal
+2021,2078/79,2021/22,Conditional grant,Budget_Estimate,Provincial government,8721.1,,,False,False,False,Normal
+2019,2076/77,2019/20,Conditional grant,Disbursement,Government of Nepal,144692.8,,,False,False,False,Normal
+2020,2077/78,2020/21,Conditional grant,Disbursement,Government of Nepal,162848.27,,,False,False,False,Normal
+2019,2076/77,2019/20,Conditional grant,Disbursement,Province Government,6742.09,,,False,False,False,Normal
+2020,2077/78,2020/21,Conditional grant,Disbursement,Province Government,7078.68,,,False,False,False,Normal
+2019,2076/77,2019/20,Conditional grant,Receipt_Or_Transfer,Government of Nepal,145153.2,,,False,False,False,Normal
+2020,2077/78,2020/21,Conditional grant,Receipt_Or_Transfer,Government of Nepal,183302.51,,,False,False,False,Normal
+2019,2076/77,2019/20,Conditional grant,Receipt_Or_Transfer,Province Government,8277.2,,,False,False,False,Normal
+2020,2077/78,2020/21,Conditional grant,Receipt_Or_Transfer,Province Government,8925.33,,,False,False,False,Normal
+2023,2080/81,2023/24,Equalization Grant,Actual,Federal Government,69219.18,,,False,False,False,Normal
+2024,2081/82,2024/25,Equalization Grant,Actual,Federal Government,70229.65,,,False,False,False,Normal
+2023,2080/81,2023/24,Equalization Grant,Actual,Province Government,5462.91,,,False,False,False,Normal
+2024,2081/82,2024/25,Equalization Grant,Actual,Province Government,5757.42,,,False,False,False,Normal
+2021,2078/79,2021/22,Equalization Grant,Actual_Expenditure,Federal Government,72352.82,,,False,False,False,Normal
+2022,2079/80,2022/23,Equalization Grant,Actual_Expenditure,Federal Government,76447.55,,,False,False,False,Normal
+2021,2078/79,2021/22,Equalization Grant,Actual_Expenditure,Provincial government,4820.12,,,False,False,False,Normal
+2022,2079/80,2022/23,Equalization Grant,Actual_Expenditure,Provincial government,5206.72,,,False,False,False,Normal
+2019,2076/77,2019/20,Equalization Grant,Balance,Government of Nepal,294.73,,,False,False,False,Normal
+2019,2076/77,2019/20,Equalization Grant,Balance,Province Government,2302.07,,,False,False,False,Normal
+2023,2080/81,2023/24,Equalization Grant,Budget,Federal Government,87352.9,,,False,False,False,Normal
+2024,2081/82,2024/25,Equalization Grant,Budget,Federal Government,88000.0,,,False,False,False,Normal
+2023,2080/81,2023/24,Equalization Grant,Budget,Province Government,7612.2,,,False,False,False,Normal
+2024,2081/82,2024/25,Equalization Grant,Budget,Province Government,7614.8,,,False,False,False,Normal
+2021,2078/79,2021/22,Equalization Grant,Budget_Estimate,Federal Government,94501.6,,,False,False,False,Normal
+2022,2079/80,2022/23,Equalization Grant,Budget_Estimate,Federal Government,100231.3,,,False,False,False,Normal
+2021,2078/79,2021/22,Equalization Grant,Budget_Estimate,Provincial government,7051.3,,,False,False,False,Normal
+2022,2079/80,2022/23,Equalization Grant,Budget_Estimate,Provincial government,7674.41,,,False,False,False,Normal
+2019,2076/77,2019/20,Equalization Grant,Disbursement,Government of Nepal,89618.27,,,False,False,False,Normal
+2020,2077/78,2020/21,Equalization Grant,Disbursement,Government of Nepal,68174.36,,,False,False,False,Normal
+2019,2076/77,2019/20,Equalization Grant,Disbursement,Province Government,3978.23,,,False,False,False,Normal
+2020,2077/78,2020/21,Equalization Grant,Disbursement,Province Government,4368.74,,,False,False,False,Normal
+2019,2076/77,2019/20,Equalization Grant,Receipt_Or_Transfer,Government of Nepal,89913.0,,,False,False,False,Normal
+2020,2077/78,2020/21,Equalization Grant,Receipt_Or_Transfer,Government of Nepal,89973.27,,,False,False,False,Normal
+2019,2076/77,2019/20,Equalization Grant,Receipt_Or_Transfer,Province Government,6280.3,,,False,False,False,Normal
+2020,2077/78,2020/21,Equalization Grant,Receipt_Or_Transfer,Province Government,6302.68,,,False,False,False,Normal
+2019,2076/77,2019/20,From Government of Nepal,Balance,Inter Government Other Fiscal Transfer,62.0,,,False,False,False,Normal
+2019,2076/77,2019/20,From Government of Nepal,Disbursement,Inter Government Other Fiscal Transfer,2505.0,,,False,False,False,Normal
+2019,2076/77,2019/20,From Government of Nepal,Receipt_Or_Transfer,Inter Government Other Fiscal Transfer,2567.0,,,False,False,False,Normal
+2019,2076/77,2019/20,From Province Government,Balance,Inter Government Other Fiscal Transfer,0.59,,,False,False,False,Normal
+2019,2076/77,2019/20,From Province Government,Disbursement,Inter Government Other Fiscal Transfer,282.0,,,False,False,False,Normal
+2019,2076/77,2019/20,From Province Government,Receipt_Or_Transfer,Inter Government Other Fiscal Transfer,282.59,,,False,False,False,Normal
+2019,2076/77,2019/20,Inter Local Level,Balance,Inter Government Other Fiscal Transfer,15.74,,,False,False,False,Normal
+2019,2076/77,2019/20,Inter Local Level,Disbursement,Inter Government Other Fiscal Transfer,27.96,,,False,False,False,Normal
+2019,2076/77,2019/20,Inter Local Level,Receipt_Or_Transfer,Inter Government Other Fiscal Transfer,43.7,,,False,False,False,Normal
+2023,2080/81,2023/24,Internal Source,Actual,Internal Source,79307.5,,,False,False,False,Normal
+2024,2081/82,2024/25,Internal Source,Actual,Internal Source,69055.32,,,False,False,False,Normal
+2021,2078/79,2021/22,Internal Source,Actual_Expenditure,Local government internal source,150654.09,,,False,False,False,Normal
+2023,2080/81,2023/24,Internal Source,Budget,Internal Source,124804.88,,,False,False,False,Normal
+2024,2081/82,2024/25,Internal Source,Budget,Internal Source,114162.54,,,False,False,False,Normal
+2021,2078/79,2021/22,Internal Source,Budget_Estimate,Local government internal source,37671.28,,,False,False,False,Normal
+2019,2076/77,2019/20,Internal Source,Receipt_Or_Transfer,Local Government,30532.4,,,False,False,False,Normal
+2020,2077/78,2020/21,Internal Source,Receipt_Or_Transfer,Local Government,50938.66,,,False,False,False,Normal
+2022,2079/80,2022/23,Local internal source,Actual_Expenditure,Internal Source,87846.66,,,False,False,False,Normal
+2022,2079/80,2022/23,Local internal source,Budget_Estimate,Internal Source,137890.07,,,False,False,False,Normal
+2019,2076/77,2019/20,Opening Balance,Receipt_Or_Transfer,Local Government,50785.1,,,False,False,False,Normal
+2020,2077/78,2020/21,Opening Balance,Receipt_Or_Transfer,Local Government,59033.92,,,False,False,False,Normal
+2023,2080/81,2023/24,Revenue Sharing,Actual,Internal Source,76163.12,,,False,False,False,Normal
+2024,2081/82,2024/25,Revenue Sharing,Actual,Internal Source,84987.59,,,False,False,False,Normal
+2022,2079/80,2022/23,Revenue Sharing,Actual_Expenditure,Internal Source,70400.73,,,False,False,False,Normal
+2023,2080/81,2023/24,Revenue Sharing,Budget,Internal Source,104758.39,,,False,False,False,Normal
+2024,2081/82,2024/25,Revenue Sharing,Budget,Internal Source,115112.92,,,False,False,False,Normal
+2022,2079/80,2022/23,Revenue Sharing,Budget_Estimate,Internal Source,107243.64,,,False,False,False,Normal
+2019,2076/77,2019/20,Revenue Sharing,Receipt_Or_Transfer,Local Government,54149.7,,,False,False,False,Normal
+2020,2077/78,2020/21,Revenue Sharing,Receipt_Or_Transfer,Local Government,73400.0,,,False,False,False,Normal
+2023,2080/81,2023/24,Special Grant-Capital,Actual,Federal Government,4917.58,,,False,False,False,Normal
+2024,2081/82,2024/25,Special Grant-Capital,Actual,Federal Government,5121.17,,,False,False,False,Normal
+2023,2080/81,2023/24,Special Grant-Capital,Actual,Province Government,639.07,,,False,False,False,Normal
+2024,2081/82,2024/25,Special Grant-Capital,Actual,Province Government,813.05,,,False,False,False,Normal
+2022,2079/80,2022/23,Special Grant-Capital,Actual_Expenditure,Federal Government,5360.66,,,False,False,False,Normal
+2022,2079/80,2022/23,Special Grant-Capital,Actual_Expenditure,Provincial government,749.08,,,False,False,False,Normal
+2023,2080/81,2023/24,Special Grant-Capital,Budget,Federal Government,7453.0,,,False,False,False,Normal
+2024,2081/82,2024/25,Special Grant-Capital,Budget,Federal Government,7341.0,,,False,False,False,Normal
+2023,2080/81,2023/24,Special Grant-Capital,Budget,Province Government,866.0,,,False,False,False,Normal
+2024,2081/82,2024/25,Special Grant-Capital,Budget,Province Government,1185.0,,,False,False,False,Normal
+2022,2079/80,2022/23,Special Grant-Capital,Budget_Estimate,Federal Government,7618.9,,,False,False,False,Normal
+2022,2079/80,2022/23,Special Grant-Capital,Budget_Estimate,Provincial government,927.36,,,False,False,False,Normal
+2023,2080/81,2023/24,Special Grant-Recurrent,Actual,Federal Government,974.46,,,False,False,False,Normal
+2024,2081/82,2024/25,Special Grant-Recurrent,Actual,Federal Government,826.38,,,False,False,False,Normal
+2023,2080/81,2023/24,Special Grant-Recurrent,Actual,Province Government,860.71,,,False,False,False,Normal
+2024,2081/82,2024/25,Special Grant-Recurrent,Actual,Province Government,766.34,,,False,False,False,Normal
+2022,2079/80,2022/23,Special Grant-Recurrent,Actual_Expenditure,Federal Government,869.24,,,False,False,False,Normal
+2022,2079/80,2022/23,Special Grant-Recurrent,Actual_Expenditure,Provincial government,1512.11,,,False,False,False,Normal
+2023,2080/81,2023/24,Special Grant-Recurrent,Budget,Federal Government,1273.9,,,False,False,False,Normal
+2024,2081/82,2024/25,Special Grant-Recurrent,Budget,Federal Government,1159.0,,,False,False,False,Normal
+2023,2080/81,2023/24,Special Grant-Recurrent,Budget,Province Government,1297.8,,,False,False,False,Normal
+2024,2081/82,2024/25,Special Grant-Recurrent,Budget,Province Government,1179.85,,,False,False,False,Normal
+2022,2079/80,2022/23,Special Grant-Recurrent,Budget_Estimate,Federal Government,1522.1,,,False,False,False,Normal
+2022,2079/80,2022/23,Special Grant-Recurrent,Budget_Estimate,Provincial government,2061.38,,,False,False,False,Normal
+2021,2078/79,2021/22,Special grant,Actual_Expenditure,Federal Government,4773.48,,,False,False,False,Normal
+2021,2078/79,2021/22,Special grant,Actual_Expenditure,Provincial government,1883.37,,,False,False,False,Normal
+2019,2076/77,2019/20,Special grant,Balance,Government of Nepal,1482.3,,,False,False,False,Normal
+2019,2076/77,2019/20,Special grant,Balance,Province Government,614.01,,,False,False,False,Normal
+2021,2078/79,2021/22,Special grant,Budget_Estimate,Federal Government,5840.9,,,False,False,False,Normal
+2021,2078/79,2021/22,Special grant,Budget_Estimate,Provincial government,2145.1,,,False,False,False,Normal
+2019,2076/77,2019/20,Special grant,Disbursement,Government of Nepal,2430.3,,,False,False,False,Normal
+2020,2077/78,2020/21,Special grant,Disbursement,Government of Nepal,4367.6,,,False,False,False,Normal
+2019,2076/77,2019/20,Special grant,Disbursement,Province Government,1970.79,,,False,False,False,Normal
+2020,2077/78,2020/21,Special grant,Disbursement,Province Government,2213.45,,,False,False,False,Normal
+2019,2076/77,2019/20,Special grant,Receipt_Or_Transfer,Government of Nepal,3912.6,,,False,False,False,Normal
+2020,2077/78,2020/21,Special grant,Receipt_Or_Transfer,Government of Nepal,5834.15,,,False,False,False,Normal
+2019,2076/77,2019/20,Special grant,Receipt_Or_Transfer,Province Government,2584.8,,,False,False,False,Normal
+2020,2077/78,2020/21,Special grant,Receipt_Or_Transfer,Province Government,2766.28,,,False,False,False,Normal
+2023,2080/81,2023/24,Total,Actual,All Sources,423790.27,,,False,False,False,Normal
+2024,2081/82,2024/25,Total,Actual,All Sources,437398.1,,,False,False,False,Normal
+2023,2080/81,2023/24,Total,Actual,Federal Government,248856.86,,,False,False,False,Normal
+2024,2081/82,2024/25,Total,Actual,Federal Government,260725.16,,,False,False,False,Normal
+2023,2080/81,2023/24,Total,Actual,Internal Source,155470.61,,,False,False,False,Normal
+2024,2081/82,2024/25,Total,Actual,Internal Source,154042.92,,,False,False,False,Normal
+2023,2080/81,2023/24,Total,Actual,Province Government,19462.8,,,False,False,False,Normal
+2024,2081/82,2024/25,Total,Actual,Province Government,22630.02,,,False,False,False,Normal
+2021,2078/79,2021/22,Total,Actual_Expenditure,All Sources,424169.39,,,False,False,False,Normal
+2022,2079/80,2022/23,Total,Actual_Expenditure,All Sources,453817.73,,,False,False,False,Normal
+2021,2078/79,2021/22,Total,Actual_Expenditure,Federal Government,254059.01,,,False,False,False,Normal
+2022,2079/80,2022/23,Total,Actual_Expenditure,Federal Government,272782.3,,,False,False,False,Normal
+2022,2079/80,2022/23,Total,Actual_Expenditure,Internal Source,158247.39,,,False,False,False,Normal
+2021,2078/79,2021/22,Total,Actual_Expenditure,Provincial government,19456.29,,,False,False,False,Normal
+2022,2079/80,2022/23,Total,Actual_Expenditure,Provincial government,22788.04,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Balance,All Sources,84247.83,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Balance,Government of Nepal,3492.32,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Balance,Inter Government Other Fiscal Transfer,78.33,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Balance,Local Government,73945.47,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Balance,Province Government,6731.71,,,False,False,False,Normal
+2023,2080/81,2023/24,Total,Budget,All Sources,551830.52,,,False,False,False,Normal
+2024,2081/82,2024/25,Total,Budget,All Sources,572860.93,,,False,False,False,Normal
+2023,2080/81,2023/24,Total,Budget,Federal Government,295738.73,,,False,False,False,Normal
+2024,2081/82,2024/25,Total,Budget,Federal Government,313318.97,,,False,False,False,Normal
+2023,2080/81,2023/24,Total,Budget,Internal Source,229563.27,,,False,False,False,Normal
+2024,2081/82,2024/25,Total,Budget,Internal Source,229275.46,,,False,False,False,Normal
+2023,2080/81,2023/24,Total,Budget,Province Government,26528.52,,,False,False,False,Normal
+2024,2081/82,2024/25,Total,Budget,Province Government,30266.49,,,False,False,False,Normal
+2021,2078/79,2021/22,Total,Budget_Estimate,All Sources,526424.84,,,False,False,False,Normal
+2022,2079/80,2022/23,Total,Budget_Estimate,All Sources,601255.11,,,False,False,False,Normal
+2021,2078/79,2021/22,Total,Budget_Estimate,Federal Government,288937.8,,,False,False,False,Normal
+2022,2079/80,2022/23,Total,Budget_Estimate,Federal Government,325694.33,,,False,False,False,Normal
+2022,2079/80,2022/23,Total,Budget_Estimate,Internal Source,245133.71,,,False,False,False,Normal
+2021,2078/79,2021/22,Total,Budget_Estimate,Provincial government,23648.6,,,False,False,False,Normal
+2022,2079/80,2022/23,Total,Budget_Estimate,Provincial government,30427.06,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Disbursement,All Sources,320059.66,,,False,False,False,Normal
+2020,2077/78,2020/21,Total,Disbursement,All Sources,391436.28,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Disbursement,Government of Nepal,239530.68,,,False,False,False,Normal
+2020,2077/78,2020/21,Total,Disbursement,Government of Nepal,239211.06,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Disbursement,Inter Government Other Fiscal Transfer,2814.96,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Disbursement,Local Government,61521.73,,,False,False,False,Normal
+2020,2077/78,2020/21,Total,Disbursement,Local Government,132847.06,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Disbursement,Province Government,16192.29,,,False,False,False,Normal
+2020,2077/78,2020/21,Total,Disbursement,Province Government,19378.16,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Receipt_Or_Transfer,All Sources,404307.49,,,False,False,False,Normal
+2020,2077/78,2020/21,Total,Receipt_Or_Transfer,All Sources,493003.86,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Receipt_Or_Transfer,Government of Nepal,243023.0,,,False,False,False,Normal
+2020,2077/78,2020/21,Total,Receipt_Or_Transfer,Government of Nepal,284198.59,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Receipt_Or_Transfer,Inter Government Other Fiscal Transfer,2893.29,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Receipt_Or_Transfer,Local Government,135467.2,,,False,False,False,Normal
+2020,2077/78,2020/21,Total,Receipt_Or_Transfer,Local Government,183372.58,,,False,False,False,Normal
+2019,2076/77,2019/20,Total,Receipt_Or_Transfer,Province Government,22924.0,,,False,False,False,Normal
+2020,2077/78,2020/21,Total,Receipt_Or_Transfer,Province Government,25432.69,,,False,False,False,Normal
+2021,2078/79,2021/22,Total including opening balance and revenue sharing,Actual_Expenditure,Local government internal source,150654.09,,,False,False,False,Normal
+2021,2078/79,2021/22,Total including opening balance and revenue sharing,Budget_Estimate,Local government internal source,213838.44,,,False,False,False,Normal

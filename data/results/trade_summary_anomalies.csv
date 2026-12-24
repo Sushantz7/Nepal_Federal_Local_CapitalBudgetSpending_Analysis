@@ -1,0 +1,49 @@
+BS_Year,AD_Year,Measure,Value,Value_NPR_Million,Start_Year_AD,Series,Series_Mean,Z_Score,Z_Flag,IQR_Flag,Is_Anomaly,Anomaly_Reason
+2064/65,2007/08,Customs_Revenue,19811022,19811.022,2007,Customs Revenue,236604.01,-1.2,False,False,False,Normal
+2065/66,2008/09,Customs_Revenue,26641862,26641.862,2008,Customs Revenue,236604.01,-1.17,False,False,False,Normal
+2069/70,2012/13,Customs_Revenue,124922208,124922.208,2012,Customs Revenue,236604.01,-0.62,False,False,False,Normal
+2070/71,2013/14,Customs_Revenue,156574270,156574.27,2013,Customs Revenue,236604.01,-0.44,False,False,False,Normal
+2075/76,2018/19,Customs_Revenue,362574874,362574.874,2018,Customs Revenue,236604.01,0.7,False,False,False,Normal
+2076/77,2019/20,Customs_Revenue,305187829,305187.829,2019,Customs Revenue,236604.01,0.38,False,False,False,Normal
+2078/79,2021/22,Customs_Revenue,506420000,506420.0,2021,Customs Revenue,236604.01,1.5,False,False,False,Normal
+2079/80,2022/23,Customs_Revenue,390700000,390700.0,2022,Customs Revenue,236604.01,0.86,False,False,False,Normal
+2063/64,2006/07,Exports,59435577,59435.577,2006,Exports,97545.74,-0.89,False,False,False,Normal
+2064/65,2007/08,Exports,58538626,58538.626,2007,Exports,97545.74,-0.91,False,False,False,Normal
+2065/66,2008/09,Exports,65330815,65330.815,2008,Exports,97545.74,-0.75,False,False,False,Normal
+2069/70,2012/13,Exports,77402266,77402.266,2012,Exports,97545.74,-0.47,False,False,False,Normal
+2070/71,2013/14,Exports,89622727,89622.727,2013,Exports,97545.74,-0.18,False,False,False,Normal
+2072/73,2015/16,Exports,70254165,70254.165,2015,Exports,97545.74,-0.64,False,False,False,Normal
+2073/74,2016/17,Exports,73036244,73036.244,2016,Exports,97545.74,-0.57,False,False,False,Normal
+2074/75,2017/18,Exports,81359796,81359.796,2017,Exports,97545.74,-0.38,False,False,False,Normal
+2075/76,2018/19,Exports,97109521,97109.521,2018,Exports,97545.74,-0.01,False,False,False,Normal
+2076/77,2019/20,Exports,97709105,97709.105,2019,Exports,97545.74,0.0,False,False,False,Normal
+2077/78,2020/21,Exports,141124080,141124.08,2020,Exports,97545.74,1.02,False,True,True,Unusually High
+2078/79,2021/22,Exports,200030962,200030.962,2021,Exports,97545.74,2.39,True,True,True,Unusually High
+2079/80,2022/23,Exports,157140695,157140.695,2022,Exports,97545.74,1.39,False,True,True,Unusually High
+2063/64,2006/07,Imports,213924953,213924.953,2006,Imports,979946.07,-1.36,False,False,False,Normal
+2064/65,2007/08,Imports,219791079,219791.079,2007,Imports,979946.07,-1.35,False,False,False,Normal
+2065/66,2008/09,Imports,284347082,284347.082,2008,Imports,979946.07,-1.24,False,False,False,Normal
+2069/70,2012/13,Imports,613635949,613635.949,2012,Imports,979946.07,-0.65,False,False,False,Normal
+2070/71,2013/14,Imports,716129853,716129.853,2013,Imports,979946.07,-0.47,False,False,False,Normal
+2072/73,2015/16,Imports,774712277,774712.277,2015,Imports,979946.07,-0.36,False,False,False,Normal
+2073/74,2016/17,Imports,984302948,984302.948,2016,Imports,979946.07,0.01,False,False,False,Normal
+2074/75,2017/18,Imports,1245103223,1245103.223,2017,Imports,979946.07,0.47,False,False,False,Normal
+2075/76,2018/19,Imports,1418535343,1418535.343,2018,Imports,979946.07,0.78,False,False,False,Normal
+2076/77,2019/20,Imports,1196799053,1196799.053,2019,Imports,979946.07,0.39,False,False,False,Normal
+2077/78,2020/21,Imports,1539837068,1539837.068,2020,Imports,979946.07,0.99,False,False,False,Normal
+2078/79,2021/22,Imports,1920448349,1920448.349,2021,Imports,979946.07,1.67,True,False,True,Unusually High
+2079/80,2022/23,Imports,1611731770,1611731.77,2022,Imports,979946.07,1.12,False,False,False,Normal
+2075/76,2018/19,Total_Trade,1515644864,1515644.864,2018,Total Trade,1674876.2,-0.45,False,False,False,Normal
+2076/77,2019/20,Total_Trade,1294508158,1294508.158,2019,Total Trade,1674876.2,-1.07,False,False,False,Normal
+2078/79,2021/22,Total_Trade,2120479311,2120479.311,2021,Total Trade,1674876.2,1.26,False,False,False,Normal
+2079/80,2022/23,Total_Trade,1768872465,1768872.465,2022,Total Trade,1674876.2,0.27,False,False,False,Normal
+2069/70,2012/13,Trade_Balance,-536643462,-536643.462,2012,Trade Balance,-1093685.07,1.42,False,False,False,Normal
+2070/71,2013/14,Trade_Balance,-626501789,-626501.789,2013,Trade Balance,-1093685.07,1.19,False,False,False,Normal
+2072/73,2015/16,Trade_Balance,-704458112,-704458.112,2015,Trade Balance,-1093685.07,0.99,False,False,False,Normal
+2073/74,2016/17,Trade_Balance,-911266704,-911266.704,2016,Trade Balance,-1093685.07,0.46,False,False,False,Normal
+2074/75,2017/18,Trade_Balance,-1163743427,-1163743.427,2017,Trade Balance,-1093685.07,-0.18,False,False,False,Normal
+2075/76,2018/19,Trade_Balance,-1321425822,-1321425.822,2018,Trade Balance,-1093685.07,-0.58,False,False,False,Normal
+2076/77,2019/20,Trade_Balance,-1099089948,-1099089.948,2019,Trade Balance,-1093685.07,-0.01,False,False,False,Normal
+2077/78,2020/21,Trade_Balance,-1398712987,-1398712.987,2020,Trade Balance,-1093685.07,-0.78,False,False,False,Normal
+2078/79,2021/22,Trade_Balance,-1720417388,-1720417.388,2021,Trade Balance,-1093685.07,-1.6,True,False,True,Unusually Low
+2079/80,2022/23,Trade_Balance,-1454591074,-1454591.074,2022,Trade Balance,-1093685.07,-0.92,False,False,False,Normal

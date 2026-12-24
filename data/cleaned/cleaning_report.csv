@@ -1,0 +1,6 @@
+File,Rows_Before,Exact_Dupes_Removed,Label_Dupes_Removed,Rows_After,Missing_Cells_Raw,Notes
+trade_by_commodity.csv,65864,0,0,65864,0,HS codes kept as 8-digit text; NPR Thousand -> Million; Flagged FY 2070/71 (revenue-only year)
+trade_by_customs_office.csv,98,0,0,98,0,NPR Thousand -> Million; Detected office column: Customs_Office
+trade_summary.csv,48,0,0,48,0,NPR Thousand -> Million
+local_gov.csv,219,0,0,219,0,Already NPR Million; checked Actual synonym dupes
+federal_expenditure.csv,487,0,14,473,0,Preserved Unit split; checked Actual synonym dupes
