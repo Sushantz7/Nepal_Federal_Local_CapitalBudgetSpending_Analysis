@@ -1,0 +1,488 @@
+Table,Item,BS_Year,AD_Year,Measure,Unit,Value
+Actual_Federal_Government_Expenditure,Capital,2072/73,2015/16,Actual,NPR_Million,123251.45
+Actual_Federal_Government_Expenditure,Capital,2071/72,2014/15,Actual,NPR_Million,88843.51
+Actual_Federal_Government_Expenditure,Capital,2070/71,2013/14,Actual,NPR_Million,66694.73
+Actual_Federal_Government_Expenditure,Capital,2069/70,2012/13,Actual,NPR_Million,54598.43
+Actual_Federal_Government_Expenditure,Capital,2068/69,2011/12,Actual,NPR_Million,51390.72
+Actual_Federal_Government_Expenditure,Capital,2079/80,2022/23,Actual_Expenditure,NPR_Million,234624.78
+Actual_Federal_Government_Expenditure,Capital,2078/79,2021/22,Actual_Expenditure,NPR_Million,216213.08
+Actual_Federal_Government_Expenditure,Capital,2077/78,2020/21,Actual_Expenditure,NPR_Million,228836.09
+Actual_Federal_Government_Expenditure,Capital,2076/77,2019/20,Actual_Expenditure,NPR_Million,189084.70
+Actual_Federal_Government_Expenditure,Capital,2075/76,2018/19,Actual_Expenditure,NPR_Million,241562.51
+Actual_Federal_Government_Expenditure,Capital,2074/75,2017/18,Actual_Expenditure,NPR_Million,270713.67
+Actual_Federal_Government_Expenditure,Capital,2073/74,2016/17,Actual_Expenditure,NPR_Million,208748.34
+Actual_Federal_Government_Expenditure,Capital,2072/73,2015/16,Actual_Expenditure,NPR_Million,123251.45
+Actual_Federal_Government_Expenditure,Capital,2071/72,2014/15,Actual_Expenditure,NPR_Million,88843.51
+Actual_Federal_Government_Expenditure,Capital,2070/71,2013/14,Actual_Expenditure,NPR_Million,66694.73
+Actual_Federal_Government_Expenditure,Capital,2079/80,2022/23,Actual_To_Budget_Percent,Percent,61.68
+Actual_Federal_Government_Expenditure,Capital,2078/79,2021/22,Actual_To_Budget_Percent,Percent,57.60
+Actual_Federal_Government_Expenditure,Capital,2077/78,2020/21,Actual_To_Budget_Percent,Percent,64.69
+Actual_Federal_Government_Expenditure,Capital,2076/77,2019/20,Actual_To_Budget_Percent,Percent,46.34
+Actual_Federal_Government_Expenditure,Capital,2075/76,2018/19,Actual_To_Budget_Percent,Percent,76.93
+Actual_Federal_Government_Expenditure,Capital,2074/75,2017/18,Actual_To_Budget_Percent,Percent,80.77
+Actual_Federal_Government_Expenditure,Capital,2073/74,2016/17,Actual_To_Budget_Percent,Percent,66.92
+Actual_Federal_Government_Expenditure,Capital,2072/73,2015/16,Actual_To_Budget_Percent,Percent,59.01
+Actual_Federal_Government_Expenditure,Capital,2071/72,2014/15,Actual_To_Budget_Percent,Percent,76.09
+Actual_Federal_Government_Expenditure,Capital,2070/71,2013/14,Actual_To_Budget_Percent,Percent,78.37
+Actual_Federal_Government_Expenditure,Capital,2069/70,2012/13,Actual_To_Budget_Percent,Percent,82.56
+Actual_Federal_Government_Expenditure,Capital,2068/69,2011/12,Actual_To_Budget_Percent,Percent,70.78
+Actual_Federal_Government_Expenditure,Capital,2081/82,2024/25,Amount,NPR_Million,223978.55
+Actual_Federal_Government_Expenditure,Capital,2080/81,2023/24,Amount,NPR_Million,192027.36
+Actual_Federal_Government_Expenditure,Capital,2079/80,2022/23,Amount,NPR_Million,234624.78
+Actual_Federal_Government_Expenditure,Capital,2078/79,2021/22,Amount,NPR_Million,216213.08
+Actual_Federal_Government_Expenditure,Capital,2077/78,2020/21,Amount,NPR_Million,228836.09
+Actual_Federal_Government_Expenditure,Capital,2076/77,2019/20,Amount,NPR_Million,189084.70
+Actual_Federal_Government_Expenditure,Capital,2075/76,2018/19,Amount,NPR_Million,241562.51
+Actual_Federal_Government_Expenditure,Capital,2074/75,2017/18,Amount,NPR_Million,270713.67
+Actual_Federal_Government_Expenditure,Capital,2081/82,2024/25,Budget,NPR_Million,358070.26
+Actual_Federal_Government_Expenditure,Capital,2080/81,2023/24,Budget,NPR_Million,309261.18
+Actual_Federal_Government_Expenditure,Capital,2079/80,2022/23,Budget,NPR_Million,370357.13
+Actual_Federal_Government_Expenditure,Capital,2078/79,2021/22,Budget,NPR_Million,375367.00
+Actual_Federal_Government_Expenditure,Capital,2077/78,2020/21,Budget,NPR_Million,353740.77
+Actual_Federal_Government_Expenditure,Capital,2073/74,2016/17,Budget,NPR_Million,311946.33
+Actual_Federal_Government_Expenditure,Capital,2081/82,2024/25,Budget_Execution_Percent,Percent,62.55
+Actual_Federal_Government_Expenditure,Capital,2080/81,2023/24,Budget_Execution_Percent,Percent,62.09
+Actual_Federal_Government_Expenditure,Capital,2079/80,2022/23,Budget_Execution_Percent,Percent,63.35
+Actual_Federal_Government_Expenditure,Capital,2078/79,2021/22,Budget_Execution_Percent,Percent,57.60
+Actual_Federal_Government_Expenditure,Capital,2077/78,2020/21,Budget_Execution_Percent,Percent,64.69
+Actual_Federal_Government_Expenditure,Capital,2076/77,2019/20,Budget_Execution_Percent,Percent,46.34
+Actual_Federal_Government_Expenditure,Capital,2077/78,2020/21,Share_Of_Total_Expenditure_Percent,Percent,19.13
+Actual_Federal_Government_Expenditure,Capital,2076/77,2019/20,Share_Of_Total_Expenditure_Percent,Percent,17.33
+Actual_Federal_Government_Expenditure,Capital,2075/76,2018/19,Share_Of_Total_Expenditure_Percent,Percent,21.75
+Actual_Federal_Government_Expenditure,Capital,2074/75,2017/18,Share_Of_Total_Expenditure_Percent,Percent,24.9
+Actual_Federal_Government_Expenditure,Capital,2073/74,2016/17,Share_Of_Total_Expenditure_Percent,Percent,24.93
+Actual_Federal_Government_Expenditure,Capital,2072/73,2015/16,Share_Of_Total_Expenditure_Percent,Percent,20.51
+Actual_Federal_Government_Expenditure,Capital,2071/72,2014/15,Share_Of_Total_Expenditure_Percent,Percent,16.71
+Actual_Federal_Government_Expenditure,Capital,2070/71,2013/14,Share_Of_Total_Expenditure_Percent,Percent,15.33
+Actual_Federal_Government_Expenditure,Capital,2069/70,2012/13,Share_Of_Total_Expenditure_Percent,Percent,15.22
+Actual_Federal_Government_Expenditure,Capital,2068/69,2011/12,Share_Of_Total_Expenditure_Percent,Percent,15.15
+Actual_Federal_Government_Expenditure,Capital,2081/82,2024/25,Share_Percent,Percent,14.80
+Actual_Federal_Government_Expenditure,Capital,2080/81,2023/24,Share_Percent,Percent,13.78
+Actual_Federal_Government_Expenditure,Capital,2079/80,2022/23,Share_Percent,Percent,16.51
+Actual_Federal_Government_Expenditure,Capital,2078/79,2021/22,Share_Percent,Percent,16.50
+Actual_Federal_Government_Expenditure,Capital,2077/78,2020/21,Share_Percent,Percent,19.12
+Actual_Federal_Government_Expenditure,Capital,2076/77,2019/20,Share_Percent,Percent,17.33
+Actual_Federal_Government_Expenditure,Capital,2075/76,2018/19,Share_Percent,Percent,21.75
+Actual_Federal_Government_Expenditure,Capital,2074/75,2017/18,Share_Percent,Percent,24.9
+Actual_Federal_Government_Expenditure,Financing,2073/74,2016/17,Actual,NPR_Million,109883.31
+Actual_Federal_Government_Expenditure,Financing,2072/73,2015/16,Actual,NPR_Million,106467.05
+Actual_Federal_Government_Expenditure,Financing,2071/72,2014/15,Actual,NPR_Million,103307.25
+Actual_Federal_Government_Expenditure,Financing,2070/71,2013/14,Actual,NPR_Million,64825.81
+Actual_Federal_Government_Expenditure,Financing,2069/70,2012/13,Actual,NPR_Million,56584.08
+Actual_Federal_Government_Expenditure,Financing,2068/69,2011/12,Actual,NPR_Million,44316.76
+Actual_Federal_Government_Expenditure,Financing,2079/80,2022/23,Actual_Expenditure,NPR_Million,195195.44
+Actual_Federal_Government_Expenditure,Financing,2078/79,2021/22,Actual_Expenditure,NPR_Million,139470.97
+Actual_Federal_Government_Expenditure,Financing,2077/78,2020/21,Actual_Expenditure,NPR_Million,121622.56
+Actual_Federal_Government_Expenditure,Financing,2076/77,2019/20,Actual_Expenditure,NPR_Million,117901.60
+Actual_Federal_Government_Expenditure,Financing,2075/76,2018/19,Actual_Expenditure,NPR_Million,152476.99
+Actual_Federal_Government_Expenditure,Financing,2074/75,2017/18,Actual_Expenditure,NPR_Million,119646.60
+Actual_Federal_Government_Expenditure,Financing,2073/74,2016/17,Actual_Expenditure,NPR_Million,109883.31
+Actual_Federal_Government_Expenditure,Financing,2072/73,2015/16,Actual_Expenditure,NPR_Million,106467.04
+Actual_Federal_Government_Expenditure,Financing,2071/72,2014/15,Actual_Expenditure,NPR_Million,103307.25
+Actual_Federal_Government_Expenditure,Financing,2070/71,2013/14,Actual_Expenditure,NPR_Million,64825.81
+Actual_Federal_Government_Expenditure,Financing,2079/80,2022/23,Actual_To_Budget_Percent,Percent,84.79
+Actual_Federal_Government_Expenditure,Financing,2078/79,2021/22,Actual_To_Budget_Percent,Percent,70.48
+Actual_Federal_Government_Expenditure,Financing,2077/78,2020/21,Actual_To_Budget_Percent,Percent,69.96
+Actual_Federal_Government_Expenditure,Financing,2076/77,2019/20,Actual_To_Budget_Percent,Percent,70.24
+Actual_Federal_Government_Expenditure,Financing,2075/76,2018/19,Actual_To_Budget_Percent,Percent,97.92
+Actual_Federal_Government_Expenditure,Financing,2074/75,2017/18,Actual_To_Budget_Percent,Percent,85.29
+Actual_Federal_Government_Expenditure,Financing,2073/74,2016/17,Actual_To_Budget_Percent,Percent,91.71
+Actual_Federal_Government_Expenditure,Financing,2072/73,2015/16,Actual_To_Budget_Percent,Percent,84.28
+Actual_Federal_Government_Expenditure,Financing,2071/72,2014/15,Actual_To_Budget_Percent,Percent,100.89
+Actual_Federal_Government_Expenditure,Financing,2070/71,2013/14,Actual_To_Budget_Percent,Percent,82.35
+Actual_Federal_Government_Expenditure,Financing,2069/70,2012/13,Actual_To_Budget_Percent,Percent,94.81
+Actual_Federal_Government_Expenditure,Financing,2068/69,2011/12,Actual_To_Budget_Percent,Percent,97.02
+Actual_Federal_Government_Expenditure,Financing,2081/82,2024/25,Amount,NPR_Million,332678.88
+Actual_Federal_Government_Expenditure,Financing,2080/81,2023/24,Amount,NPR_Million,272247.78
+Actual_Federal_Government_Expenditure,Financing,2079/80,2022/23,Amount,NPR_Million,195195.44
+Actual_Federal_Government_Expenditure,Financing,2078/79,2021/22,Amount,NPR_Million,139470.97
+Actual_Federal_Government_Expenditure,Financing,2077/78,2020/21,Amount,NPR_Million,121622.56
+Actual_Federal_Government_Expenditure,Financing,2076/77,2019/20,Amount,NPR_Million,117901.60
+Actual_Federal_Government_Expenditure,Financing,2075/76,2018/19,Amount,NPR_Million,152476.99
+Actual_Federal_Government_Expenditure,Financing,2074/75,2017/18,Amount,NPR_Million,119646.60
+Actual_Federal_Government_Expenditure,Financing,2081/82,2024/25,Budget,NPR_Million,376478.70
+Actual_Federal_Government_Expenditure,Financing,2080/81,2023/24,Budget,NPR_Million,309493.67
+Actual_Federal_Government_Expenditure,Financing,2079/80,2022/23,Budget,NPR_Million,249495.17
+Actual_Federal_Government_Expenditure,Financing,2078/79,2021/22,Budget,NPR_Million,197884.60
+Actual_Federal_Government_Expenditure,Financing,2077/78,2020/21,Budget,NPR_Million,173836.60
+Actual_Federal_Government_Expenditure,Financing,2073/74,2016/17,Budget,NPR_Million,119810.9
+Actual_Federal_Government_Expenditure,Financing,2081/82,2024/25,Budget_Execution_Percent,Percent,88.37
+Actual_Federal_Government_Expenditure,Financing,2080/81,2023/24,Budget_Execution_Percent,Percent,87.97
+Actual_Federal_Government_Expenditure,Financing,2079/80,2022/23,Budget_Execution_Percent,Percent,78.24
+Actual_Federal_Government_Expenditure,Financing,2078/79,2021/22,Budget_Execution_Percent,Percent,70.48
+Actual_Federal_Government_Expenditure,Financing,2077/78,2020/21,Budget_Execution_Percent,Percent,69.96
+Actual_Federal_Government_Expenditure,Financing,2076/77,2019/20,Budget_Execution_Percent,Percent,70.24
+Actual_Federal_Government_Expenditure,Financing,2077/78,2020/21,Share_Of_Total_Expenditure_Percent,Percent,10.16
+Actual_Federal_Government_Expenditure,Financing,2076/77,2019/20,Share_Of_Total_Expenditure_Percent,Percent,10.81
+Actual_Federal_Government_Expenditure,Financing,2075/76,2018/19,Share_Of_Total_Expenditure_Percent,Percent,13.73
+Actual_Federal_Government_Expenditure,Financing,2074/75,2017/18,Share_Of_Total_Expenditure_Percent,Percent,11
+Actual_Federal_Government_Expenditure,Financing,2073/74,2016/17,Share_Of_Total_Expenditure_Percent,Percent,13.13
+Actual_Federal_Government_Expenditure,Financing,2072/73,2015/16,Share_Of_Total_Expenditure_Percent,Percent,17.71
+Actual_Federal_Government_Expenditure,Financing,2071/72,2014/15,Share_Of_Total_Expenditure_Percent,Percent,19.43
+Actual_Federal_Government_Expenditure,Financing,2070/71,2013/14,Share_Of_Total_Expenditure_Percent,Percent,14.90
+Actual_Federal_Government_Expenditure,Financing,2069/70,2012/13,Share_Of_Total_Expenditure_Percent,Percent,15.78
+Actual_Federal_Government_Expenditure,Financing,2068/69,2011/12,Share_Of_Total_Expenditure_Percent,Percent,13.07
+Actual_Federal_Government_Expenditure,Financing,2081/82,2024/25,Share_Percent,Percent,21.98
+Actual_Federal_Government_Expenditure,Financing,2080/81,2023/24,Share_Percent,Percent,19.54
+Actual_Federal_Government_Expenditure,Financing,2079/80,2022/23,Share_Percent,Percent,13.73
+Actual_Federal_Government_Expenditure,Financing,2078/79,2021/22,Share_Percent,Percent,10.65
+Actual_Federal_Government_Expenditure,Financing,2077/78,2020/21,Share_Percent,Percent,10.16
+Actual_Federal_Government_Expenditure,Financing,2076/77,2019/20,Share_Percent,Percent,10.81
+Actual_Federal_Government_Expenditure,Financing,2075/76,2018/19,Share_Percent,Percent,13.73
+Actual_Federal_Government_Expenditure,Financing,2074/75,2017/18,Share_Percent,Percent,11
+Actual_Federal_Government_Expenditure,Recurrent,2073/74,2016/17,Actual,NPR_Million,518616.14
+Actual_Federal_Government_Expenditure,Recurrent,2072/73,2015/16,Actual,NPR_Million,371297.09
+Actual_Federal_Government_Expenditure,Recurrent,2071/72,2014/15,Actual,NPR_Million,339407.6
+Actual_Federal_Government_Expenditure,Recurrent,2070/71,2013/14,Actual,NPR_Million,303531.75
+Actual_Federal_Government_Expenditure,Recurrent,2069/70,2012/13,Actual,NPR_Million,247455.47
+Actual_Federal_Government_Expenditure,Recurrent,2068/69,2011/12,Actual,NPR_Million,243460
+Actual_Federal_Government_Expenditure,Recurrent,2079/80,2022/23,Actual_Expenditure,NPR_Million,991506.73
+Actual_Federal_Government_Expenditure,Recurrent,2078/79,2021/22,Actual_Expenditure,NPR_Million,954316.76
+Actual_Federal_Government_Expenditure,Recurrent,2077/78,2020/21,Actual_Expenditure,NPR_Million,846217.30
+Actual_Federal_Government_Expenditure,Recurrent,2076/77,2019/20,Actual_Expenditure,NPR_Million,784148.90
+Actual_Federal_Government_Expenditure,Recurrent,2075/76,2018/19,Actual_Expenditure,NPR_Million,716417.58
+Actual_Federal_Government_Expenditure,Recurrent,2074/75,2017/18,Actual_Expenditure,NPR_Million,696919.55
+Actual_Federal_Government_Expenditure,Recurrent,2073/74,2016/17,Actual_Expenditure,NPR_Million,518616.14
+Actual_Federal_Government_Expenditure,Recurrent,2072/73,2015/16,Actual_Expenditure,NPR_Million,371297.09
+Actual_Federal_Government_Expenditure,Recurrent,2071/72,2014/15,Actual_Expenditure,NPR_Million,339407.60
+Actual_Federal_Government_Expenditure,Recurrent,2070/71,2013/14,Actual_Expenditure,NPR_Million,303531.75
+Actual_Federal_Government_Expenditure,Recurrent,2079/80,2022/23,Actual_To_Budget_Percent,Percent,83.80
+Actual_Federal_Government_Expenditure,Recurrent,2078/79,2021/22,Actual_To_Budget_Percent,Percent,90.07
+Actual_Federal_Government_Expenditure,Recurrent,2077/78,2020/21,Actual_To_Budget_Percent,Percent,89.35
+Actual_Federal_Government_Expenditure,Recurrent,2076/77,2019/20,Actual_To_Budget_Percent,Percent,81.93
+Actual_Federal_Government_Expenditure,Recurrent,2075/76,2018/19,Actual_To_Budget_Percent,Percent,84.74
+Actual_Federal_Government_Expenditure,Recurrent,2074/75,2017/18,Actual_To_Budget_Percent,Percent,86.73
+Actual_Federal_Government_Expenditure,Recurrent,2072/73,2015/16,Actual_To_Budget_Percent,Percent,76.67
+Actual_Federal_Government_Expenditure,Recurrent,2071/72,2014/15,Actual_To_Budget_Percent,Percent,85.07
+Actual_Federal_Government_Expenditure,Recurrent,2070/71,2013/14,Actual_To_Budget_Percent,Percent,85.88
+Actual_Federal_Government_Expenditure,Recurrent,2069/70,2012/13,Actual_To_Budget_Percent,Percent,88.69
+Actual_Federal_Government_Expenditure,Recurrent,2068/69,2011/12,Actual_To_Budget_Percent,Percent,91.32
+Actual_Federal_Government_Expenditure,Recurrent,2081/82,2024/25,Amount,NPR_Million,956588.49
+Actual_Federal_Government_Expenditure,Recurrent,2080/81,2023/24,Amount,NPR_Million,929126.44
+Actual_Federal_Government_Expenditure,Recurrent,2079/80,2022/23,Amount,NPR_Million,991506.73
+Actual_Federal_Government_Expenditure,Recurrent,2078/79,2021/22,Amount,NPR_Million,954316.76
+Actual_Federal_Government_Expenditure,Recurrent,2077/78,2020/21,Amount,NPR_Million,846217.30
+Actual_Federal_Government_Expenditure,Recurrent,2076/77,2019/20,Amount,NPR_Million,784148.90
+Actual_Federal_Government_Expenditure,Recurrent,2075/76,2018/19,Amount,NPR_Million,716417.58
+Actual_Federal_Government_Expenditure,Recurrent,2074/75,2017/18,Amount,NPR_Million,696919.55
+Actual_Federal_Government_Expenditure,Recurrent,2081/82,2024/25,Budget,NPR_Million,1125754.04
+Actual_Federal_Government_Expenditure,Recurrent,2080/81,2023/24,Budget,NPR_Million,1132557.25
+Actual_Federal_Government_Expenditure,Recurrent,2079/80,2022/23,Budget,NPR_Million,1173985.00
+Actual_Federal_Government_Expenditure,Recurrent,2078/79,2021/22,Budget,NPR_Million,1059577.60
+Actual_Federal_Government_Expenditure,Recurrent,2077/78,2020/21,Budget,NPR_Million,947068.03
+Actual_Federal_Government_Expenditure,Recurrent,2073/74,2016/17,Budget,NPR_Million,617164.13
+Actual_Federal_Government_Expenditure,Recurrent,2081/82,2024/25,Budget_Execution_Percent,Percent,84.97
+Actual_Federal_Government_Expenditure,Recurrent,2080/81,2023/24,Budget_Execution_Percent,Percent,82.04
+Actual_Federal_Government_Expenditure,Recurrent,2079/80,2022/23,Budget_Execution_Percent,Percent,84.46
+Actual_Federal_Government_Expenditure,Recurrent,2078/79,2021/22,Budget_Execution_Percent,Percent,90.07
+Actual_Federal_Government_Expenditure,Recurrent,2077/78,2020/21,Budget_Execution_Percent,Percent,89.35
+Actual_Federal_Government_Expenditure,Recurrent,2076/77,2019/20,Budget_Execution_Percent,Percent,81.93
+Actual_Federal_Government_Expenditure,Recurrent,2077/78,2020/21,Share_Of_Total_Expenditure_Percent,Percent,70.71
+Actual_Federal_Government_Expenditure,Recurrent,2076/77,2019/20,Share_Of_Total_Expenditure_Percent,Percent,71.87
+Actual_Federal_Government_Expenditure,Recurrent,2075/76,2018/19,Share_Of_Total_Expenditure_Percent,Percent,64.52
+Actual_Federal_Government_Expenditure,Recurrent,2074/75,2017/18,Share_Of_Total_Expenditure_Percent,Percent,64.1
+Actual_Federal_Government_Expenditure,Recurrent,2073/74,2016/17,Share_Of_Total_Expenditure_Percent,Percent,61.94
+Actual_Federal_Government_Expenditure,Recurrent,2072/73,2015/16,Share_Of_Total_Expenditure_Percent,Percent,61.78
+Actual_Federal_Government_Expenditure,Recurrent,2071/72,2014/15,Share_Of_Total_Expenditure_Percent,Percent,63.85
+Actual_Federal_Government_Expenditure,Recurrent,2070/71,2013/14,Share_Of_Total_Expenditure_Percent,Percent,69.77
+Actual_Federal_Government_Expenditure,Recurrent,2069/70,2012/13,Share_Of_Total_Expenditure_Percent,Percent,69
+Actual_Federal_Government_Expenditure,Recurrent,2068/69,2011/12,Share_Of_Total_Expenditure_Percent,Percent,71.78
+Actual_Federal_Government_Expenditure,Recurrent,2081/82,2024/25,Share_Percent,Percent,63.21
+Actual_Federal_Government_Expenditure,Recurrent,2080/81,2023/24,Share_Percent,Percent,66.68
+Actual_Federal_Government_Expenditure,Recurrent,2079/80,2022/23,Share_Percent,Percent,69.76
+Actual_Federal_Government_Expenditure,Recurrent,2078/79,2021/22,Share_Percent,Percent,72.85
+Actual_Federal_Government_Expenditure,Recurrent,2077/78,2020/21,Share_Percent,Percent,70.71
+Actual_Federal_Government_Expenditure,Recurrent,2076/77,2019/20,Share_Percent,Percent,71.86
+Actual_Federal_Government_Expenditure,Recurrent,2075/76,2018/19,Share_Percent,Percent,64.52
+Actual_Federal_Government_Expenditure,Recurrent,2074/75,2017/18,Share_Percent,Percent,64.1
+Actual_Federal_Government_Expenditure,Total,2073/74,2016/17,Actual,NPR_Million,837247.79
+Actual_Federal_Government_Expenditure,Total,2072/73,2015/16,Actual,NPR_Million,601015.58
+Actual_Federal_Government_Expenditure,Total,2071/72,2014/15,Actual,NPR_Million,531558.36
+Actual_Federal_Government_Expenditure,Total,2070/71,2013/14,Actual,NPR_Million,435052.29
+Actual_Federal_Government_Expenditure,Total,2069/70,2012/13,Actual,NPR_Million,358637.98
+Actual_Federal_Government_Expenditure,Total,2068/69,2011/12,Actual,NPR_Million,339167.48
+Actual_Federal_Government_Expenditure,Total,2079/80,2022/23,Actual_Expenditure,NPR_Million,1421326.95
+Actual_Federal_Government_Expenditure,Total,2078/79,2021/22,Actual_Expenditure,NPR_Million,1310000.81
+Actual_Federal_Government_Expenditure,Total,2077/78,2020/21,Actual_Expenditure,NPR_Million,1196675.95
+Actual_Federal_Government_Expenditure,Total,2076/77,2019/20,Actual_Expenditure,NPR_Million,1091135.20
+Actual_Federal_Government_Expenditure,Total,2075/76,2018/19,Actual_Expenditure,NPR_Million,1110457.08
+Actual_Federal_Government_Expenditure,Total,2074/75,2017/18,Actual_Expenditure,NPR_Million,1087279.82
+Actual_Federal_Government_Expenditure,Total,2073/74,2016/17,Actual_Expenditure,NPR_Million,837247.79
+Actual_Federal_Government_Expenditure,Total,2072/73,2015/16,Actual_Expenditure,NPR_Million,601015.58
+Actual_Federal_Government_Expenditure,Total,2071/72,2014/15,Actual_Expenditure,NPR_Million,531558.36
+Actual_Federal_Government_Expenditure,Total,2070/71,2013/14,Actual_Expenditure,NPR_Million,435052.29
+Actual_Federal_Government_Expenditure,Total,2079/80,2022/23,Actual_To_Budget_Percent,Percent,79.23
+Actual_Federal_Government_Expenditure,Total,2078/79,2021/22,Actual_To_Budget_Percent,Percent,80.23
+Actual_Federal_Government_Expenditure,Total,2077/78,2020/21,Actual_To_Budget_Percent,Percent,81.15
+Actual_Federal_Government_Expenditure,Total,2076/77,2019/20,Actual_To_Budget_Percent,Percent,71.18
+Actual_Federal_Government_Expenditure,Total,2075/76,2018/19,Actual_To_Budget_Percent,Percent,84.44
+Actual_Federal_Government_Expenditure,Total,2074/75,2017/18,Actual_To_Budget_Percent,Percent,85.01
+Actual_Federal_Government_Expenditure,Total,2073/74,2016/17,Actual_To_Budget_Percent,Percent,79.82
+Actual_Federal_Government_Expenditure,Total,2072/73,2015/16,Actual_To_Budget_Percent,Percent,73.34
+Actual_Federal_Government_Expenditure,Total,2071/72,2014/15,Actual_To_Budget_Percent,Percent,86.00
+Actual_Federal_Government_Expenditure,Total,2070/71,2013/14,Actual_To_Budget_Percent,Percent,84.11
+Actual_Federal_Government_Expenditure,Total,2069/70,2012/13,Actual_To_Budget_Percent,Percent,88.59
+Actual_Federal_Government_Expenditure,Total,2068/69,2011/12,Actual_To_Budget_Percent,Percent,88.12
+Actual_Federal_Government_Expenditure,Total,2081/82,2024/25,Amount,NPR_Million,1513245.92
+Actual_Federal_Government_Expenditure,Total,2080/81,2023/24,Amount,NPR_Million,1393401.58
+Actual_Federal_Government_Expenditure,Total,2079/80,2022/23,Amount,NPR_Million,1421326.95
+Actual_Federal_Government_Expenditure,Total,2078/79,2021/22,Amount,NPR_Million,1310000.81
+Actual_Federal_Government_Expenditure,Total,2077/78,2020/21,Amount,NPR_Million,1196675.95
+Actual_Federal_Government_Expenditure,Total,2076/77,2019/20,Amount,NPR_Million,1091135.20
+Actual_Federal_Government_Expenditure,Total,2075/76,2018/19,Amount,NPR_Million,1110457.08
+Actual_Federal_Government_Expenditure,Total,2074/75,2017/18,Amount,NPR_Million,1087279.82
+Actual_Federal_Government_Expenditure,Total,2081/82,2024/25,Budget,NPR_Million,1860303.00
+Actual_Federal_Government_Expenditure,Total,2080/81,2023/24,Budget,NPR_Million,1751312.10
+Actual_Federal_Government_Expenditure,Total,2079/80,2022/23,Budget,NPR_Million,1793837.30
+Actual_Federal_Government_Expenditure,Total,2078/79,2021/22,Budget,NPR_Million,1632829.20
+Actual_Federal_Government_Expenditure,Total,2077/78,2020/21,Budget,NPR_Million,1474645.40
+Actual_Federal_Government_Expenditure,Total,2073/74,2016/17,Budget,NPR_Million,1048921.35
+Actual_Federal_Government_Expenditure,Total,2081/82,2024/25,Budget_Execution_Percent,Percent,81.34
+Actual_Federal_Government_Expenditure,Total,2080/81,2023/24,Budget_Execution_Percent,Percent,79.56
+Actual_Federal_Government_Expenditure,Total,2079/80,2022/23,Budget_Execution_Percent,Percent,79.23
+Actual_Federal_Government_Expenditure,Total,2078/79,2021/22,Budget_Execution_Percent,Percent,80.23
+Actual_Federal_Government_Expenditure,Total,2077/78,2020/21,Budget_Execution_Percent,Percent,81.15
+Actual_Federal_Government_Expenditure,Total,2076/77,2019/20,Budget_Execution_Percent,Percent,71.18
+Actual_Federal_Government_Expenditure,Total,2072/73,2015/16,Share_Of_Total_Expenditure_Percent,Percent,100
+Actual_Federal_Government_Expenditure,Total,2071/72,2014/15,Share_Of_Total_Expenditure_Percent,Percent,100
+Actual_Federal_Government_Expenditure,Total,2070/71,2013/14,Share_Of_Total_Expenditure_Percent,Percent,100
+Actual_Federal_Government_Expenditure,Total,2069/70,2012/13,Share_Of_Total_Expenditure_Percent,Percent,100
+Actual_Federal_Government_Expenditure,Total,2068/69,2011/12,Share_Of_Total_Expenditure_Percent,Percent,100
+Actual_Federal_Government_Expenditure,Total,2078/79,2021/22,Share_Percent,Percent,100.00
+Actual_Federal_Government_Expenditure,Total,2077/78,2020/21,Share_Percent,Percent,100
+Actual_Federal_Government_Expenditure,Total,2076/77,2019/20,Share_Percent,Percent,100.00
+Actual_Federal_Government_Expenditure,Total,2075/76,2018/19,Share_Percent,Percent,100
+Actual_Federal_Government_Expenditure,Total,2074/75,2017/18,Share_Percent,Percent,100
+Annual_Growth_Rates,Capital Expenditure,2073/74,2016/17,Growth_Percent,Percent,69.37
+Annual_Growth_Rates,Capital Expenditure,2072/73,2015/16,Growth_Percent,Percent,38.73
+Annual_Growth_Rates,Capital Expenditure,2071/72,2014/15,Growth_Percent,Percent,33.21
+Annual_Growth_Rates,Capital Expenditure,2070/71,2013/14,Growth_Percent,Percent,22.16
+Annual_Growth_Rates,Capital Expenditure,2069/70,2012/13,Growth_Percent,Percent,6.24
+Annual_Growth_Rates,Defence,2073/74,2016/17,Growth_Percent,Percent,22.84
+Annual_Growth_Rates,Defence,2072/73,2015/16,Growth_Percent,Percent,5.86
+Annual_Growth_Rates,Defence,2071/72,2014/15,Growth_Percent,Percent,2.44
+Annual_Growth_Rates,Defence,2070/71,2013/14,Growth_Percent,Percent,54.87
+Annual_Growth_Rates,Economic Affairs,2073/74,2016/17,Growth_Percent,Percent,63.93
+Annual_Growth_Rates,Economic Affairs,2072/73,2015/16,Growth_Percent,Percent,26.88
+Annual_Growth_Rates,Economic Affairs,2071/72,2014/15,Growth_Percent,Percent,24.98
+Annual_Growth_Rates,Economic Affairs,2070/71,2013/14,Growth_Percent,Percent,31.42
+Annual_Growth_Rates,Economic Affairs,2069/70,2012/13,Growth_Percent,Percent,4.64
+Annual_Growth_Rates,Education,2073/74,2016/17,Growth_Percent,Percent,19.74
+Annual_Growth_Rates,Education,2072/73,2015/16,Growth_Percent,Percent,13.59
+Annual_Growth_Rates,Education,2071/72,2014/15,Growth_Percent,Percent,2.59
+Annual_Growth_Rates,Education,2070/71,2013/14,Growth_Percent,Percent,24.66
+Annual_Growth_Rates,Education,2069/70,2012/13,Growth_Percent,Percent,0.61
+Annual_Growth_Rates,Environmental Protection,2072/73,2015/16,Growth_Percent,Percent,55.7
+Annual_Growth_Rates,Environmental Protection,2071/72,2014/15,Growth_Percent,Percent,193.24
+Annual_Growth_Rates,Environmental Protection,2070/71,2013/14,Growth_Percent,Percent,47.38
+Annual_Growth_Rates,Environmental Protection,2069/70,2012/13,Growth_Percent,Percent,59.05
+Annual_Growth_Rates,Financing Expenditure,2073/74,2016/17,Growth_Percent,Percent,3.21
+Annual_Growth_Rates,Financing Expenditure,2072/73,2015/16,Growth_Percent,Percent,3.06
+Annual_Growth_Rates,Financing Expenditure,2071/72,2014/15,Growth_Percent,Percent,59.36
+Annual_Growth_Rates,Financing Expenditure,2070/71,2013/14,Growth_Percent,Percent,14.57
+Annual_Growth_Rates,Financing Expenditure,2069/70,2012/13,Growth_Percent,Percent,27.68
+Annual_Growth_Rates,General Public Services,2073/74,2016/17,Growth_Percent,Percent,18.04
+Annual_Growth_Rates,General Public Services,2071/72,2014/15,Growth_Percent,Percent,58.99
+Annual_Growth_Rates,General Public Services,2070/71,2013/14,Growth_Percent,Percent,4.78
+Annual_Growth_Rates,General Public Services,2069/70,2012/13,Growth_Percent,Percent,19.43
+Annual_Growth_Rates,Health,2073/74,2016/17,Growth_Percent,Percent,33.37
+Annual_Growth_Rates,Health,2072/73,2015/16,Growth_Percent,Percent,15.41
+Annual_Growth_Rates,Health,2071/72,2014/15,Growth_Percent,Percent,11.12
+Annual_Growth_Rates,Health,2070/71,2013/14,Growth_Percent,Percent,21.25
+Annual_Growth_Rates,Housing and Community Amenities,2073/74,2016/17,Growth_Percent,Percent,79.89
+Annual_Growth_Rates,Housing and Community Amenities,2072/73,2015/16,Growth_Percent,Percent,34.68
+Annual_Growth_Rates,Housing and Community Amenities,2071/72,2014/15,Growth_Percent,Percent,18.64
+Annual_Growth_Rates,Housing and Community Amenities,2070/71,2013/14,Growth_Percent,Percent,28.9
+Annual_Growth_Rates,Housing and Community Amenities,2069/70,2012/13,Growth_Percent,Percent,3.87
+Annual_Growth_Rates,Public Order and Safety,2073/74,2016/17,Growth_Percent,Percent,63.79
+Annual_Growth_Rates,Public Order and Safety,2072/73,2015/16,Growth_Percent,Percent,2.43
+Annual_Growth_Rates,Public Order and Safety,2070/71,2013/14,Growth_Percent,Percent,19.08
+Annual_Growth_Rates,"Recreation, Culture and Religion",2073/74,2016/17,Growth_Percent,Percent,63.44
+Annual_Growth_Rates,"Recreation, Culture and Religion",2072/73,2015/16,Growth_Percent,Percent,18.44
+Annual_Growth_Rates,"Recreation, Culture and Religion",2070/71,2013/14,Growth_Percent,Percent,62.21
+Annual_Growth_Rates,"Recreation, Culture and Religion",2069/70,2012/13,Growth_Percent,Percent,16.74
+Annual_Growth_Rates,Recurrent Expenditure,2073/74,2016/17,Growth_Percent,Percent,39.68
+Annual_Growth_Rates,Recurrent Expenditure,2072/73,2015/16,Growth_Percent,Percent,9.4
+Annual_Growth_Rates,Recurrent Expenditure,2071/72,2014/15,Growth_Percent,Percent,11.82
+Annual_Growth_Rates,Recurrent Expenditure,2070/71,2013/14,Growth_Percent,Percent,22.66
+Annual_Growth_Rates,Recurrent Expenditure,2069/70,2012/13,Growth_Percent,Percent,1.64
+Annual_Growth_Rates,Revenue,2073/74,2016/17,Growth_Percent,Percent,26.4
+Annual_Growth_Rates,Revenue,2072/73,2015/16,Growth_Percent,Percent,18.75
+Annual_Growth_Rates,Revenue,2071/72,2014/15,Growth_Percent,Percent,13.81
+Annual_Growth_Rates,Revenue,2070/71,2013/14,Growth_Percent,Percent,20.47
+Annual_Growth_Rates,Revenue,2069/70,2012/13,Growth_Percent,Percent,21.13
+Annual_Growth_Rates,Social Protection,2073/74,2016/17,Growth_Percent,Percent,90.62
+Annual_Growth_Rates,Social Protection,2072/73,2015/16,Growth_Percent,Percent,34.26
+Annual_Growth_Rates,Social Protection,2071/72,2014/15,Growth_Percent,Percent,19.55
+Annual_Growth_Rates,Social Protection,2070/71,2013/14,Growth_Percent,Percent,6.31
+Annual_Growth_Rates,Social Protection,2069/70,2012/13,Growth_Percent,Percent,11.42
+Annual_Growth_Rates,Total Expenditure,2073/74,2016/17,Growth_Percent,Percent,39.31
+Annual_Growth_Rates,Total Expenditure,2072/73,2015/16,Growth_Percent,Percent,13.07
+Annual_Growth_Rates,Total Expenditure,2071/72,2014/15,Growth_Percent,Percent,22.18
+Annual_Growth_Rates,Total Expenditure,2070/71,2013/14,Growth_Percent,Percent,21.31
+Annual_Growth_Rates,Total Expenditure,2069/70,2012/13,Growth_Percent,Percent,5.74
+Expenditure_By_Development_Region,Central Development Region,2073/74,2016/17,Actual,NPR_Million,501683.6
+Expenditure_By_Development_Region,Central Development Region,2072/73,2015/16,Actual,NPR_Million,384187.43
+Expenditure_By_Development_Region,Central Development Region,2071/72,2014/15,Actual,NPR_Million,346541.96
+Expenditure_By_Development_Region,Central Development Region,2070/71,2013/14,Actual,NPR_Million,277763.73
+Expenditure_By_Development_Region,Central Development Region,2069/70,2012/13,Actual,NPR_Million,231796.16
+Expenditure_By_Development_Region,Central Development Region,2068/69,2011/12,Actual,NPR_Million,209251.18
+Expenditure_By_Development_Region,Central Development Region,2073/74,2016/17,Share_Of_Total_Expenditure_Percent,Percent,51.84
+Expenditure_By_Development_Region,Central Development Region,2072/73,2015/16,Share_Of_Total_Expenditure_Percent,Percent,53.78
+Expenditure_By_Development_Region,Central Development Region,2071/72,2014/15,Share_Of_Total_Expenditure_Percent,Percent,53.87
+Expenditure_By_Development_Region,Central Development Region,2070/71,2013/14,Share_Of_Total_Expenditure_Percent,Percent,53.05
+Expenditure_By_Development_Region,Central Development Region,2069/70,2012/13,Share_Of_Total_Expenditure_Percent,Percent,53.56
+Expenditure_By_Development_Region,Central Development Region,2068/69,2011/12,Share_Of_Total_Expenditure_Percent,Percent,41.8
+Expenditure_By_Development_Region,Development Partner and Commodity Aid,2073/74,2016/17,Actual,NPR_Million,21417.26
+Expenditure_By_Development_Region,Development Partner and Commodity Aid,2072/73,2015/16,Actual,NPR_Million,19253.22
+Expenditure_By_Development_Region,Development Partner and Commodity Aid,2071/72,2014/15,Actual,NPR_Million,22263.81
+Expenditure_By_Development_Region,Development Partner and Commodity Aid,2070/71,2013/14,Actual,NPR_Million,17722.11
+Expenditure_By_Development_Region,Development Partner and Commodity Aid,2069/70,2012/13,Actual,NPR_Million,11551.9
+Expenditure_By_Development_Region,Development Partner and Commodity Aid,2068/69,2011/12,Actual,NPR_Million,12581.12
+Expenditure_By_Development_Region,Development Partner and Commodity Aid,2073/74,2016/17,Share_Of_Total_Expenditure_Percent,Percent,3.07
+Expenditure_By_Development_Region,Development Partner and Commodity Aid,2072/73,2015/16,Share_Of_Total_Expenditure_Percent,Percent,4.1
+Expenditure_By_Development_Region,Development Partner and Commodity Aid,2071/72,2014/15,Share_Of_Total_Expenditure_Percent,Percent,5.55
+Expenditure_By_Development_Region,Development Partner and Commodity Aid,2070/71,2013/14,Share_Of_Total_Expenditure_Percent,Percent,5.29
+Expenditure_By_Development_Region,Development Partner and Commodity Aid,2069/70,2012/13,Share_Of_Total_Expenditure_Percent,Percent,4.23
+Expenditure_By_Development_Region,Development Partner and Commodity Aid,2068/69,2011/12,Share_Of_Total_Expenditure_Percent,Percent,3.71
+Expenditure_By_Development_Region,Eastern Development Region,2073/74,2016/17,Actual,NPR_Million,100602.3
+Expenditure_By_Development_Region,Eastern Development Region,2072/73,2015/16,Actual,NPR_Million,63931
+Expenditure_By_Development_Region,Eastern Development Region,2071/72,2014/15,Actual,NPR_Million,54511.79
+Expenditure_By_Development_Region,Eastern Development Region,2070/71,2013/14,Actual,NPR_Million,46506.57
+Expenditure_By_Development_Region,Eastern Development Region,2069/70,2012/13,Actual,NPR_Million,37660.55
+Expenditure_By_Development_Region,Eastern Development Region,2068/69,2011/12,Actual,NPR_Million,39432.71
+Expenditure_By_Development_Region,Eastern Development Region,2073/74,2016/17,Share_Of_Total_Expenditure_Percent,Percent,14.44
+Expenditure_By_Development_Region,Eastern Development Region,2072/73,2015/16,Share_Of_Total_Expenditure_Percent,Percent,13.63
+Expenditure_By_Development_Region,Eastern Development Region,2071/72,2014/15,Share_Of_Total_Expenditure_Percent,Percent,13.59
+Expenditure_By_Development_Region,Eastern Development Region,2070/71,2013/14,Share_Of_Total_Expenditure_Percent,Percent,13.88
+Expenditure_By_Development_Region,Eastern Development Region,2069/70,2012/13,Share_Of_Total_Expenditure_Percent,Percent,13.79
+Expenditure_By_Development_Region,Eastern Development Region,2068/69,2011/12,Share_Of_Total_Expenditure_Percent,Percent,11.63
+Expenditure_By_Development_Region,Far-Western Development Region,2073/74,2016/17,Actual,NPR_Million,51542.45
+Expenditure_By_Development_Region,Far-Western Development Region,2072/73,2015/16,Actual,NPR_Million,33708.23
+Expenditure_By_Development_Region,Far-Western Development Region,2071/72,2014/15,Actual,NPR_Million,28705.92
+Expenditure_By_Development_Region,Far-Western Development Region,2070/71,2013/14,Actual,NPR_Million,26314.91
+Expenditure_By_Development_Region,Far-Western Development Region,2069/70,2012/13,Actual,NPR_Million,20744.34
+Expenditure_By_Development_Region,Far-Western Development Region,2068/69,2011/12,Actual,NPR_Million,20413.92
+Expenditure_By_Development_Region,Far-Western Development Region,2073/74,2016/17,Share_Of_Total_Expenditure_Percent,Percent,7.4
+Expenditure_By_Development_Region,Far-Western Development Region,2072/73,2015/16,Share_Of_Total_Expenditure_Percent,Percent,7.19
+Expenditure_By_Development_Region,Far-Western Development Region,2071/72,2014/15,Share_Of_Total_Expenditure_Percent,Percent,7.16
+Expenditure_By_Development_Region,Far-Western Development Region,2070/71,2013/14,Share_Of_Total_Expenditure_Percent,Percent,7.85
+Expenditure_By_Development_Region,Far-Western Development Region,2069/70,2012/13,Share_Of_Total_Expenditure_Percent,Percent,7.6
+Expenditure_By_Development_Region,Far-Western Development Region,2068/69,2011/12,Share_Of_Total_Expenditure_Percent,Percent,6.02
+Expenditure_By_Development_Region,Mid-Western Development Region,2073/74,2016/17,Actual,NPR_Million,84396.04
+Expenditure_By_Development_Region,Mid-Western Development Region,2072/73,2015/16,Actual,NPR_Million,56602.46
+Expenditure_By_Development_Region,Mid-Western Development Region,2071/72,2014/15,Actual,NPR_Million,49420.34
+Expenditure_By_Development_Region,Mid-Western Development Region,2070/71,2013/14,Actual,NPR_Million,40341.77
+Expenditure_By_Development_Region,Mid-Western Development Region,2069/70,2012/13,Actual,NPR_Million,32166.86
+Expenditure_By_Development_Region,Mid-Western Development Region,2068/69,2011/12,Actual,NPR_Million,33102.4
+Expenditure_By_Development_Region,Mid-Western Development Region,2073/74,2016/17,Share_Of_Total_Expenditure_Percent,Percent,12.11
+Expenditure_By_Development_Region,Mid-Western Development Region,2072/73,2015/16,Share_Of_Total_Expenditure_Percent,Percent,12.7
+Expenditure_By_Development_Region,Mid-Western Development Region,2071/72,2014/15,Share_Of_Total_Expenditure_Percent,Percent,12.32
+Expenditure_By_Development_Region,Mid-Western Development Region,2070/71,2013/14,Share_Of_Total_Expenditure_Percent,Percent,12.04
+Expenditure_By_Development_Region,Mid-Western Development Region,2069/70,2012/13,Share_Of_Total_Expenditure_Percent,Percent,11.78
+Expenditure_By_Development_Region,Mid-Western Development Region,2068/69,2011/12,Share_Of_Total_Expenditure_Percent,Percent,9.76
+Expenditure_By_Development_Region,Non Votable Expenditure,2073/74,2016/17,Share_Of_Total_Expenditure_Percent,Percent,6.83
+Expenditure_By_Development_Region,Non Votable Expenditure,2072/73,2015/16,Share_Of_Total_Expenditure_Percent,Percent,16.39
+Expenditure_By_Development_Region,Non Votable Expenditure,2071/72,2014/15,Share_Of_Total_Expenditure_Percent,Percent,18.4
+Expenditure_By_Development_Region,Non Votable Expenditure,2070/71,2013/14,Share_Of_Total_Expenditure_Percent,Percent,16.53
+Expenditure_By_Development_Region,Non Votable Expenditure,2069/70,2012/13,Share_Of_Total_Expenditure_Percent,Percent,18.3
+Expenditure_By_Development_Region,Non Votable Expenditure,2068/69,2011/12,Share_Of_Total_Expenditure_Percent,Percent,10.72
+Expenditure_By_Development_Region,Retirement Facilities,2073/74,2016/17,Actual,NPR_Million,47622.82
+Expenditure_By_Development_Region,Retirement Facilities,2072/73,2015/16,Actual,NPR_Million,35762.36
+Expenditure_By_Development_Region,Retirement Facilities,2071/72,2014/15,Actual,NPR_Million,34401.12
+Expenditure_By_Development_Region,Retirement Facilities,2070/71,2013/14,Actual,NPR_Million,26944.37
+Expenditure_By_Development_Region,Retirement Facilities,2069/70,2012/13,Actual,NPR_Million,23999.93
+Expenditure_By_Development_Region,Retirement Facilities,2068/69,2011/12,Actual,NPR_Million,18549.84
+Expenditure_By_Development_Region,Retirement Facilities,2073/74,2016/17,Share_Of_Total_Expenditure_Percent,Percent,10.25
+Expenditure_By_Development_Region,Retirement Facilities,2072/73,2015/16,Share_Of_Total_Expenditure_Percent,Percent,7.62
+Expenditure_By_Development_Region,Retirement Facilities,2071/72,2014/15,Share_Of_Total_Expenditure_Percent,Percent,8.58
+Expenditure_By_Development_Region,Retirement Facilities,2070/71,2013/14,Share_Of_Total_Expenditure_Percent,Percent,8.04
+Expenditure_By_Development_Region,Retirement Facilities,2069/70,2012/13,Share_Of_Total_Expenditure_Percent,Percent,8.79
+Expenditure_By_Development_Region,Retirement Facilities,2068/69,2011/12,Share_Of_Total_Expenditure_Percent,Percent,5.47
+Expenditure_By_Development_Region,Western Development Region,2073/74,2016/17,Actual,NPR_Million,99023.39
+Expenditure_By_Development_Region,Western Development Region,2072/73,2015/16,Actual,NPR_Million,62586.47
+Expenditure_By_Development_Region,Western Development Region,2071/72,2014/15,Actual,NPR_Million,52378.35
+Expenditure_By_Development_Region,Western Development Region,2070/71,2013/14,Actual,NPR_Million,44125.3
+Expenditure_By_Development_Region,Western Development Region,2069/70,2012/13,Actual,NPR_Million,36270.07
+Expenditure_By_Development_Region,Western Development Region,2068/69,2011/12,Actual,NPR_Million,36967.27
+Expenditure_By_Development_Region,Western Development Region,2073/74,2016/17,Share_Of_Total_Expenditure_Percent,Percent,14.21
+Expenditure_By_Development_Region,Western Development Region,2072/73,2015/16,Share_Of_Total_Expenditure_Percent,Percent,13.34
+Expenditure_By_Development_Region,Western Development Region,2071/72,2014/15,Share_Of_Total_Expenditure_Percent,Percent,13.06
+Expenditure_By_Development_Region,Western Development Region,2070/71,2013/14,Share_Of_Total_Expenditure_Percent,Percent,13.17
+Expenditure_By_Development_Region,Western Development Region,2069/70,2012/13,Share_Of_Total_Expenditure_Percent,Percent,13.28
+Expenditure_By_Development_Region,Western Development Region,2068/69,2011/12,Share_Of_Total_Expenditure_Percent,Percent,10.9
+Expenditure_By_Priority,Priority One (P1),2073/74,2016/17,Actual,NPR_Million,735819.93
+Expenditure_By_Priority,Priority One (P1),2072/73,2015/16,Actual,NPR_Million,526844.46
+Expenditure_By_Priority,Priority One (P1),2071/72,2014/15,Actual,NPR_Million,467995.48
+Expenditure_By_Priority,Priority One (P1),2070/71,2013/14,Actual,NPR_Million,379839.15
+Expenditure_By_Priority,Priority One (P1),2069/70,2012/13,Actual,NPR_Million,325020.2
+Expenditure_By_Priority,Priority One (P1),2068/69,2011/12,Actual,NPR_Million,298037.61
+Expenditure_By_Priority,Priority One (P1),2073/74,2016/17,Share_Of_Total_Expenditure_Percent,Percent,87.89
+Expenditure_By_Priority,Priority One (P1),2072/73,2015/16,Share_Of_Total_Expenditure_Percent,Percent,87.66
+Expenditure_By_Priority,Priority One (P1),2071/72,2014/15,Share_Of_Total_Expenditure_Percent,Percent,88.04
+Expenditure_By_Priority,Priority One (P1),2070/71,2013/14,Share_Of_Total_Expenditure_Percent,Percent,87.31
+Expenditure_By_Priority,Priority One (P1),2069/70,2012/13,Share_Of_Total_Expenditure_Percent,Percent,90.63
+Expenditure_By_Priority,Priority One (P1),2068/69,2011/12,Share_Of_Total_Expenditure_Percent,Percent,87.87
+Expenditure_By_Priority,Priority Two and Three (P2 and P3),2073/74,2016/17,Actual,NPR_Million,101427.86
+Expenditure_By_Priority,Priority Two and Three (P2 and P3),2072/73,2015/16,Actual,NPR_Million,74171.13
+Expenditure_By_Priority,Priority Two and Three (P2 and P3),2071/72,2014/15,Actual,NPR_Million,63562.88
+Expenditure_By_Priority,Priority Two and Three (P2 and P3),2070/71,2013/14,Actual,NPR_Million,55213.13
+Expenditure_By_Priority,Priority Two and Three (P2 and P3),2069/70,2012/13,Actual,NPR_Million,33617.78
+Expenditure_By_Priority,Priority Two and Three (P2 and P3),2068/69,2011/12,Actual,NPR_Million,41129.88
+Expenditure_By_Priority,Priority Two and Three (P2 and P3),2073/74,2016/17,Share_Of_Total_Expenditure_Percent,Percent,12.11
+Expenditure_By_Priority,Priority Two and Three (P2 and P3),2072/73,2015/16,Share_Of_Total_Expenditure_Percent,Percent,12.34
+Expenditure_By_Priority,Priority Two and Three (P2 and P3),2071/72,2014/15,Share_Of_Total_Expenditure_Percent,Percent,11.96
+Expenditure_By_Priority,Priority Two and Three (P2 and P3),2070/71,2013/14,Share_Of_Total_Expenditure_Percent,Percent,12.69
+Expenditure_By_Priority,Priority Two and Three (P2 and P3),2069/70,2012/13,Share_Of_Total_Expenditure_Percent,Percent,9.37
+Expenditure_By_Priority,Priority Two and Three (P2 and P3),2068/69,2011/12,Share_Of_Total_Expenditure_Percent,Percent,12.13
+Mode_Of_Payment,Direct Payments Grant_Capital,2081/82,2024/25,Amount,NPR_Million,2183.88
+Mode_Of_Payment,Direct Payments Grant_Capital,2080/81,2023/24,Amount,NPR_Million,1829.23
+Mode_Of_Payment,Direct Payments Grant_Financing,2081/82,2024/25,Amount,NPR_Million,5914.60
+Mode_Of_Payment,Direct Payments Grant_Financing,2080/81,2023/24,Amount,NPR_Million,2721.80
+Mode_Of_Payment,Direct Payments Grant_Recurrent,2081/82,2024/25,Amount,NPR_Million,3145.57
+Mode_Of_Payment,Direct Payments Grant_Recurrent,2080/81,2023/24,Amount,NPR_Million,3172.15
+Mode_Of_Payment,Direct Payments Loan_Capital,2081/82,2024/25,Amount,NPR_Million,13989.66
+Mode_Of_Payment,Direct Payments Loan_Capital,2080/81,2023/24,Amount,NPR_Million,11231.03
+Mode_Of_Payment,Direct Payments Loan_Financing,2081/82,2024/25,Amount,NPR_Million,24483.27
+Mode_Of_Payment,Direct Payments Loan_Financing,2080/81,2023/24,Amount,NPR_Million,25842.76
+Mode_Of_Payment,Direct Payments Loan_Recurrent,2081/82,2024/25,Amount,NPR_Million,0.00
+Mode_Of_Payment,Direct Payments Loan_Recurrent,2080/81,2023/24,Amount,NPR_Million,14.83
+Mode_Of_Payment,Domestic Loan / Grant_Capital,2081/82,2024/25,Amount,NPR_Million,121935.39
+Mode_Of_Payment,Domestic Loan / Grant_Capital,2080/81,2023/24,Amount,NPR_Million,93153.99
+Mode_Of_Payment,Domestic Loan / Grant_Financing,2081/82,2024/25,Amount,NPR_Million,590.00
+Mode_Of_Payment,Domestic Loan / Grant_Financing,2080/81,2023/24,Amount,NPR_Million,11894.05
+Mode_Of_Payment,Domestic Loan / Grant_Recurrent,2081/82,2024/25,Amount,NPR_Million,131395.00
+Mode_Of_Payment,Domestic Loan / Grant_Recurrent,2080/81,2023/24,Amount,NPR_Million,86986.20
+Mode_Of_Payment,GON Domestic_Capital,2081/82,2024/25,Amount,NPR_Million,18291.76
+Mode_Of_Payment,GON Domestic_Capital,2080/81,2023/24,Amount,NPR_Million,20548.57
+Mode_Of_Payment,GON Domestic_Financing,2081/82,2024/25,Amount,NPR_Million,299480.25
+Mode_Of_Payment,GON Domestic_Financing,2080/81,2023/24,Amount,NPR_Million,229228.73
+Mode_Of_Payment,GON Domestic_Recurrent,2081/82,2024/25,Amount,NPR_Million,787176.71
+Mode_Of_Payment,GON Domestic_Recurrent,2080/81,2023/24,Amount,NPR_Million,809243.12
+Mode_Of_Payment,Grant in Cash_Capital,2081/82,2024/25,Amount,NPR_Million,769.00
+Mode_Of_Payment,Grant in Cash_Capital,2080/81,2023/24,Amount,NPR_Million,685.47
+Mode_Of_Payment,Grant in Cash_Financing,2081/82,2024/25,Amount,NPR_Million,0.00
+Mode_Of_Payment,Grant in Cash_Recurrent,2081/82,2024/25,Amount,NPR_Million,2543.14
+Mode_Of_Payment,Grant in Cash_Recurrent,2080/81,2023/24,Amount,NPR_Million,2084.44
+Mode_Of_Payment,Grant in Kinds_Capital,2081/82,2024/25,Amount,NPR_Million,0.00
+Mode_Of_Payment,Grant in Kinds_Capital,2080/81,2023/24,Amount,NPR_Million,142.80
+Mode_Of_Payment,Grant in Kinds_Financing,2081/82,2024/25,Amount,NPR_Million,0.00
+Mode_Of_Payment,Grant in Kinds_Recurrent,2081/82,2024/25,Amount,NPR_Million,1939.77
+Mode_Of_Payment,Grant in Kinds_Recurrent,2080/81,2023/24,Amount,NPR_Million,2234.72
+Mode_Of_Payment,Loan in Cash_Capital,2081/82,2024/25,Amount,NPR_Million,39621.06
+Mode_Of_Payment,Loan in Cash_Capital,2080/81,2023/24,Amount,NPR_Million,39166.92
+Mode_Of_Payment,Loan in Cash_Financing,2081/82,2024/25,Amount,NPR_Million,824.31
+Mode_Of_Payment,Loan in Cash_Financing,2080/81,2023/24,Amount,NPR_Million,390.00
+Mode_Of_Payment,Loan in Cash_Recurrent,2081/82,2024/25,Amount,NPR_Million,4006.49
+Mode_Of_Payment,Loan in Cash_Recurrent,2080/81,2023/24,Amount,NPR_Million,74.15
+Mode_Of_Payment,Reimbursable Grant_Capital,2081/82,2024/25,Amount,NPR_Million,3584.42
+Mode_Of_Payment,Reimbursable Grant_Capital,2080/81,2023/24,Amount,NPR_Million,3430.03
+Mode_Of_Payment,Reimbursable Grant_Financing,2081/82,2024/25,Amount,NPR_Million,0.00
+Mode_Of_Payment,Reimbursable Grant_Recurrent,2081/82,2024/25,Amount,NPR_Million,7097.02
+Mode_Of_Payment,Reimbursable Grant_Recurrent,2080/81,2023/24,Amount,NPR_Million,6988.16
+Mode_Of_Payment,Reimbursable Loan_Capital,2081/82,2024/25,Amount,NPR_Million,23603.37
+Mode_Of_Payment,Reimbursable Loan_Capital,2080/81,2023/24,Amount,NPR_Million,21839.33
+Mode_Of_Payment,Reimbursable Loan_Financing,2081/82,2024/25,Amount,NPR_Million,1386.45
+Mode_Of_Payment,Reimbursable Loan_Financing,2080/81,2023/24,Amount,NPR_Million,2170.45
+Mode_Of_Payment,Reimbursable Loan_Recurrent,2081/82,2024/25,Amount,NPR_Million,19284.79
+Mode_Of_Payment,Reimbursable Loan_Recurrent,2080/81,2023/24,Amount,NPR_Million,18328.68
